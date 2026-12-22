@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T21:33:57",
+ "generado": "2026-12-22T02:41:11",
  "modo": "PRÁCTICA",
  "broker": "simulado",
  "estrategia": {
@@ -9504,30 +9504,30 @@
  "laboratorio": {
   "activo": true,
   "contadores": {
-   "descartada": 44,
-   "investigacion": 13
+   "descartada": 78,
+   "investigacion": 18
   },
   "descartadas_por_fase": {
-   "examen": 30,
-   "investigacion": 14
+   "examen": 45,
+   "investigacion": 33
   },
-  "pruebas": 30,
+  "pruebas": 45,
   "ultima_noche": {
-   "fecha": "2026-12-21T21:16:31",
+   "fecha": "2026-12-22T02:32:22",
    "descubiertas": {
     "hermes": 0,
     "plantilla": 10,
-    "inventada": 0,
-    "mutacion": 7
+    "inventada": 19,
+    "mutacion": 10
    },
-   "investigadas": 29,
-   "prometedoras": 27,
+   "investigadas": 39,
+   "prometedoras": 20,
    "examinadas": 15,
    "aprobadas": [],
-   "minutos": 1.6,
+   "minutos": 8.8,
    "estados": {
-    "descartada": 44,
-    "investigacion": 13
+    "descartada": 78,
+    "investigacion": 18
    }
   },
   "lista": [
@@ -9599,78 +9599,6 @@
      "operaciones_anio": 4.2,
      "periodo": [
       "2018-11-07",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "f0da794f7166",
-    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · cripto · top 3",
-    "familia": "patron",
-    "origen": "inventada",
-    "estado": "investigacion",
-    "fase": "investigacion",
-    "motivo": "prometedora: 6.41% al año, Sharpe 0.6, peor caída -18.04%; pendiente del examen completo",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:16:37",
-    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, solo si EUNL está en tendencia. · Revisa cada mes, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 6.41,
-     "sharpe": 0.6,
-     "caida_pct": -18.04,
-     "operaciones_anio": 19.8,
-     "periodo": [
-      "2018-11-07",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "cc164ab713ee",
-    "nombre": "Cruce 20/100 en IS3N · refugio 4GLD",
-    "familia": "cruce",
-    "origen": "plantilla",
-    "estado": "investigacion",
-    "fase": null,
-    "motivo": "prometedora: 8.56% al año, Sharpe 0.59, peor caída -26.1%; pendiente del examen completo",
-    "creada": "2026-12-21T21:16:31",
-    "actualizada": "2026-12-21T21:16:37",
-    "descripcion": "Invierte en IS3N si su media de 20 días está por encima de la de 100 · Revisa cada semana, elige hasta 1 de IS3N y si no hay ninguno apto va a 4GLD.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 8.56,
-     "sharpe": 0.59,
-     "caida_pct": -26.1,
-     "operaciones_anio": 6.9,
-     "periodo": [
-      "2015-06-10",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "3e644a465d3e",
-    "nombre": "Tendencia IUSN media 250 (mensual) · refugio 4GLD",
-    "familia": "tendencia",
-    "origen": "plantilla",
-    "estado": "investigacion",
-    "fase": null,
-    "motivo": "prometedora: 7.83% al año, Sharpe 0.57, peor caída -27.92%; pendiente del examen completo",
-    "creada": "2026-12-21T21:16:31",
-    "actualizada": "2026-12-21T21:16:38",
-    "descripcion": "Invierte en IUSN cuando su precio está por encima de su media de 250 días · Revisa cada mes, elige hasta 1 de IUSN y si no hay ninguno apto va a 4GLD.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 7.83,
-     "sharpe": 0.57,
-     "caida_pct": -27.92,
-     "operaciones_anio": 4.0,
-     "periodo": [
-      "2019-04-25",
       "2026-12-21"
      ]
     }
@@ -9840,6 +9768,1134 @@
      "periodo": [
       "2004-11-26",
       "2026-12-21"
+     ]
+    }
+   },
+   {
+    "id": "f8c5371502d4",
+    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · cripto · top 3 · variante 222-1",
+    "familia": "patron",
+    "origen": "mutacion",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 3.19% al año, Sharpe 0.32, peor caída -32.37%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:32:51",
+    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, solo si EUNL está en tendencia. · Revisa cada mes, elige hasta 2 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · cripto · top 3",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 3.19,
+     "sharpe": 0.32,
+     "caida_pct": -32.37,
+     "operaciones_anio": 16.7,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "623533fdaaf1",
+    "nombre": "Tendencia IUSN media 250 (mensual) · refugio 4GLD · variante 224-2",
+    "familia": "tendencia",
+    "origen": "mutacion",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 6.72% al año, Sharpe 0.5, peor caída -29.23%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:33:00",
+    "descripcion": "Invierte en IUSN cuando su precio está por encima de su media de 250 días · Revisa cada mes, elige hasta 1 de IUSN y si no hay ninguno apto va a 4GLD.",
+    "padre": "Tendencia IUSN media 250 (mensual) · refugio 4GLD",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 6.72,
+     "sharpe": 0.5,
+     "caida_pct": -29.23,
+     "operaciones_anio": 3.0,
+     "periodo": [
+      "2019-04-25",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "2c09584da8b1",
+    "nombre": "Rebotes tras caídas: RSI de 2 días por debajo de 10 · cripto · top 3 · variante 225-1",
+    "familia": "rebote",
+    "origen": "mutacion",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 3.6% al año, Sharpe 0.48, peor caída -12.94%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:33:02",
+    "descripcion": "Compra RSI de 2 días por debajo de 10, pero dentro de una tendencia alcista. · Revisa cada día, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": "Rebotes tras caídas: RSI de 2 días por debajo de 10 · cripto · top 3",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 3.6,
+     "sharpe": 0.48,
+     "caida_pct": -12.94,
+     "operaciones_anio": 86.2,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "99d05608586c",
+    "nombre": "Rebotes tras caídas: RSI de 2 días por debajo de 10 · cripto · top 3 · variante 225-2",
+    "familia": "rebote",
+    "origen": "mutacion",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 2.52% al año, Sharpe 0.34, peor caída -16.36%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:33:03",
+    "descripcion": "Compra RSI de 2 días por debajo de 10, pero dentro de una tendencia alcista. · Revisa cada día, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": "Rebotes tras caídas: RSI de 2 días por debajo de 10 · cripto · top 3",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 2.52,
+     "sharpe": 0.34,
+     "caida_pct": -16.36,
+     "operaciones_anio": 90.7,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "c8857bfe17d9",
+    "nombre": "Datos de empresas: margen alto y ventas creciendo · acciones eeuu · top 10",
+    "familia": "empresas",
+    "origen": "inventada",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 5.78% al año, Sharpe 0.52, peor caída -21.17%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:28",
+    "descripcion": "Compra margen alto y ventas creciendo, solo si EUNL está en tendencia. · Revisa cada mes, elige hasta 10 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 5.78,
+     "sharpe": 0.52,
+     "caida_pct": -21.17,
+     "operaciones_anio": 45.3,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "043f9a1379ce",
+    "nombre": "Calendario: subida en 126 días · etf · top 3",
+    "familia": "calendario",
+    "origen": "inventada",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 2.65% al año, Sharpe 0.37, peor caída -17.11%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:58",
+    "descripcion": "Compra subida en 126 días, en tendencia (sobre su media de 200 días), solo de lunes a miércoles. · Revisa cada mes, elige hasta 3 de IUSN, 4GLD, XDWS, XDWH, EUNH, VWCE, IS3N, SXR8 y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 2.65,
+     "sharpe": 0.37,
+     "caida_pct": -17.11,
+     "operaciones_anio": 26.4,
+     "periodo": [
+      "2020-07-27",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "66d3272ac14d",
+    "nombre": "Datos de empresas: ventas creciendo más de un 5% al año · acciones eeuu · top 5",
+    "familia": "empresas",
+    "origen": "inventada",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 6.19% al año, Sharpe 0.52, peor caída -29.71%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:34:35",
+    "descripcion": "Compra ventas creciendo más de un 5% al año, en tendencia (sobre su media de 200 días), solo si EUNL está en tendencia. · Revisa cada mes, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 6.19,
+     "sharpe": 0.52,
+     "caida_pct": -29.71,
+     "operaciones_anio": 15.2,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "c54f7544aaed",
+    "nombre": "Calendario: subida en 63 días · cripto · top 3",
+    "familia": "calendario",
+    "origen": "inventada",
+    "estado": "investigacion",
+    "fase": null,
+    "motivo": "prometedora: 3.44% al año, Sharpe 0.43, peor caída -17.05%; pendiente del examen completo",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:34:51",
+    "descripcion": "Compra subida en 63 días, en tendencia (sobre su media de 200 días), solo en el cambio de mes (últimos días y 3 primeros). · Revisa cada semana, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 3.44,
+     "sharpe": 0.43,
+     "caida_pct": -17.05,
+     "operaciones_anio": 45.4,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "8638d4f3bbdc",
+    "nombre": "Cruce 20/100 en IS3N · refugio 4GLD · variante 223-1",
+    "familia": "cruce",
+    "origen": "mutacion",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (8.1% frente a 12.64% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:41:11",
+    "descripcion": "Invierte en IS3N si su media de 20 días está por encima de la de 100 · Revisa cada mes, elige hasta 1 de IS3N y si no hay ninguno apto va a 4GLD.",
+    "padre": "Cruce 20/100 en IS3N · refugio 4GLD",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 8.59,
+     "sharpe": 0.56,
+     "caida_pct": -31.68,
+     "operaciones_anio": 7.9,
+     "periodo": [
+      "2015-06-10",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 8.1,
+     "cagr_fuera_vigente_pct": 12.64,
+     "caida_pct": -31.68,
+     "caida_vigente_pct": -24.07,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "3e644a465d3e",
+    "nombre": "Tendencia IUSN media 250 (mensual) · refugio 4GLD",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (10.97% frente a 20.14% al año)",
+    "creada": "2026-12-21T21:16:31",
+    "actualizada": "2026-12-22T02:40:47",
+    "descripcion": "Invierte en IUSN cuando su precio está por encima de su media de 250 días · Revisa cada mes, elige hasta 1 de IUSN y si no hay ninguno apto va a 4GLD.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 7.83,
+     "sharpe": 0.57,
+     "caida_pct": -27.92,
+     "operaciones_anio": 4.0,
+     "periodo": [
+      "2019-04-25",
+      "2026-12-21"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 10.97,
+     "cagr_fuera_vigente_pct": 20.14,
+     "caida_pct": -27.92,
+     "caida_vigente_pct": -25.04,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "cc164ab713ee",
+    "nombre": "Cruce 20/100 en IS3N · refugio 4GLD",
+    "familia": "cruce",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (9.41% frente a 12.64% al año)",
+    "creada": "2026-12-21T21:16:31",
+    "actualizada": "2026-12-22T02:40:30",
+    "descripcion": "Invierte en IS3N si su media de 20 días está por encima de la de 100 · Revisa cada semana, elige hasta 1 de IS3N y si no hay ninguno apto va a 4GLD.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 8.56,
+     "sharpe": 0.59,
+     "caida_pct": -26.1,
+     "operaciones_anio": 6.9,
+     "periodo": [
+      "2015-06-10",
+      "2026-12-21"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 9.41,
+     "cagr_fuera_vigente_pct": 12.64,
+     "caida_pct": -26.1,
+     "caida_vigente_pct": -24.07,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "f0da794f7166",
+    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · cripto · top 3",
+    "familia": "patron",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (7.43% frente a 20.22% al año)",
+    "creada": "2026-12-21T21:10:08",
+    "actualizada": "2026-12-22T02:40:06",
+    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, solo si EUNL está en tendencia. · Revisa cada mes, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 6.41,
+     "sharpe": 0.6,
+     "caida_pct": -18.04,
+     "operaciones_anio": 19.8,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-21"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 7.43,
+     "cagr_fuera_vigente_pct": 20.22,
+     "caida_pct": -18.04,
+     "caida_vigente_pct": -25.11,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "76799c0a45f7",
+    "nombre": "Momentum dual todos vs XEON (252 días)",
+    "familia": "dual",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (9.63% frente a 14.5% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:39:47",
+    "descripcion": "Elige el ETF que más sube si supera a XEON; si no, XEON · Revisa cada mes, elige hasta 1 de EUNL, VWCE, SXR8, SXRV, EUNK, IS3N, IUSN, XDWT y si no hay ninguno apto va a XEON.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 11.19,
+     "sharpe": 0.63,
+     "caida_pct": -26.27,
+     "operaciones_anio": 7.0,
+     "periodo": [
+      "2020-07-27",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 9.63,
+     "cagr_fuera_vigente_pct": 14.5,
+     "caida_pct": -26.27,
+     "caida_vigente_pct": -26.04,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "a44b82b8e43f",
+    "nombre": "Cruce 20/100 en IS3N · refugio 4GLD · variante 223-2",
+    "familia": "cruce",
+    "origen": "mutacion",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (4.26% frente a 12.64% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:39:33",
+    "descripcion": "Invierte en IS3N si su media de 20 días está por encima de la de 100 · Revisa cada semana, elige hasta 1 de IS3N y si no hay ninguno apto va a 4GLD.",
+    "padre": "Cruce 20/100 en IS3N · refugio 4GLD",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 9.7,
+     "sharpe": 0.65,
+     "caida_pct": -24.34,
+     "operaciones_anio": 9.1,
+     "periodo": [
+      "2015-06-10",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 4.26,
+     "cagr_fuera_vigente_pct": 12.64,
+     "caida_pct": -24.34,
+     "caida_vigente_pct": -24.07,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "293d4d9440eb",
+    "nombre": "Tendencia VWCE media 100 (semanal) · refugio 4GLD",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (9.22% frente a 14.5% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:39:07",
+    "descripcion": "Invierte en VWCE cuando su precio está por encima de su media de 100 días · Revisa cada semana, elige hasta 1 de VWCE y si no hay ninguno apto va a 4GLD.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 8.54,
+     "sharpe": 0.67,
+     "caida_pct": -18.93,
+     "operaciones_anio": 11.1,
+     "periodo": [
+      "2020-07-27",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 9.22,
+     "cagr_fuera_vigente_pct": 14.5,
+     "caida_pct": -18.93,
+     "caida_vigente_pct": -26.04,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "5e5d235eda45",
+    "nombre": "Tendencia IUSN media 250 (mensual) · refugio 4GLD · variante 224-1",
+    "familia": "tendencia",
+    "origen": "mutacion",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (10.97% frente a 20.14% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:38:51",
+    "descripcion": "Invierte en IUSN cuando su precio está por encima de su media de 250 días · Revisa cada mes, elige hasta 1 de IUSN y si no hay ninguno apto va a 4GLD.",
+    "padre": "Tendencia IUSN media 250 (mensual) · refugio 4GLD",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 9.68,
+     "sharpe": 0.67,
+     "caida_pct": -22.09,
+     "operaciones_anio": 3.8,
+     "periodo": [
+      "2019-04-25",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 10.97,
+     "cagr_fuera_vigente_pct": 20.14,
+     "caida_pct": -22.09,
+     "caida_vigente_pct": -25.04,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "24e661b18f26",
+    "nombre": "Cruce 20/100 en SXRV · refugio XEON",
+    "familia": "cruce",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (10.42% frente a 14.16% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:38:32",
+    "descripcion": "Invierte en SXRV si su media de 20 días está por encima de la de 100 · Revisa cada semana, elige hasta 1 de SXRV y si no hay ninguno apto va a XEON.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 10.22,
+     "sharpe": 0.7,
+     "caida_pct": -29.09,
+     "operaciones_anio": 5.2,
+     "periodo": [
+      "2011-05-11",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 10.42,
+     "cagr_fuera_vigente_pct": 14.16,
+     "caida_pct": -29.09,
+     "caida_vigente_pct": -23.77,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "30c0bb9a13c4",
+    "nombre": "Cruce 30/150 en VWCE · refugio 4GLD",
+    "familia": "cruce",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (8.98% frente a 14.5% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:38:01",
+    "descripcion": "Invierte en VWCE si su media de 30 días está por encima de la de 150 · Revisa cada semana, elige hasta 1 de VWCE y si no hay ninguno apto va a 4GLD.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 9.7,
+     "sharpe": 0.75,
+     "caida_pct": -23.92,
+     "operaciones_anio": 3.0,
+     "periodo": [
+      "2020-07-27",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 8.98,
+     "cagr_fuera_vigente_pct": 14.5,
+     "caida_pct": -23.92,
+     "caida_vigente_pct": -26.04,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "670880e4d08b",
+    "nombre": "Tendencia EUNL media 100 (mensual) · refugio XEON",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (9.1% frente a 15.04% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:37:47",
+    "descripcion": "Invierte en EUNL cuando su precio está por encima de su media de 100 días · Revisa cada mes, elige hasta 1 de EUNL y si no hay ninguno apto va a XEON.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 8.59,
+     "sharpe": 0.77,
+     "caida_pct": -26.33,
+     "operaciones_anio": 4.9,
+     "periodo": [
+      "2010-09-29",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 9.1,
+     "cagr_fuera_vigente_pct": 15.04,
+     "caida_pct": -26.33,
+     "caida_vigente_pct": -23.18,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "73c1b848c244",
+    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · cripto · top 3 · variante 222-2",
+    "familia": "patron",
+    "origen": "mutacion",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (13.74% frente a 20.22% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:37:16",
+    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, solo si EUNL está en tendencia. · Revisa cada mes, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · cripto · top 3",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 9.02,
+     "sharpe": 0.78,
+     "caida_pct": -19.41,
+     "operaciones_anio": 19.0,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 13.74,
+     "cagr_fuera_vigente_pct": 20.22,
+     "caida_pct": -19.41,
+     "caida_vigente_pct": -25.11,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "0907aeb784c9",
+    "nombre": "Tendencia SXRV media 200 (mensual) · refugio XEON",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (13.13% frente a 14.16% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:36:58",
+    "descripcion": "Invierte en SXRV cuando su precio está por encima de su media de 200 días · Revisa cada mes, elige hasta 1 de SXRV y si no hay ninguno apto va a XEON.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 13.46,
+     "sharpe": 0.84,
+     "caida_pct": -27.81,
+     "operaciones_anio": 2.8,
+     "periodo": [
+      "2011-05-11",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 13.13,
+     "cagr_fuera_vigente_pct": 14.16,
+     "caida_pct": -27.81,
+     "caida_vigente_pct": -23.77,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "b6a737057e94",
+    "nombre": "Tendencia SXR8 media 250 (mensual) · refugio EUNH",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (13.19% frente a 14.92% al año)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:36:28",
+    "descripcion": "Invierte en SXR8 cuando su precio está por encima de su media de 250 días · Revisa cada mes, elige hasta 1 de SXR8 y si no hay ninguno apto va a EUNH.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 11.94,
+     "sharpe": 0.9,
+     "caida_pct": -20.81,
+     "operaciones_anio": 2.5,
+     "periodo": [
+      "2011-05-19",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 13.19,
+     "cagr_fuera_vigente_pct": 14.92,
+     "caida_pct": -20.81,
+     "caida_vigente_pct": -23.67,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "08fc5d3bcb7e",
+    "nombre": "Calendario: subida en 252 días · etf · top 1",
+    "familia": "calendario",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "examen",
+    "motivo": "fuera de muestra no mejora a la vigente (8.32% frente a 14.5% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:35:58",
+    "descripcion": "Compra subida en 252 días, en tendencia (sobre su media de 200 días), solo si EUNL está en tendencia, solo en los 4 primeros días hábiles del mes. · Revisa cada semana, elige hasta 1 de SXRV, EUNL, EUNH, XDWT, SXR8, XDWS, VWCE, EUNK y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 5.71,
+     "sharpe": 0.9,
+     "caida_pct": -9.56,
+     "operaciones_anio": 13.1,
+     "periodo": [
+      "2020-07-27",
+      "2026-12-22"
+     ]
+    },
+    "examen": {
+     "cagr_fuera_pct": 8.32,
+     "cagr_fuera_vigente_pct": 14.5,
+     "caida_pct": -9.56,
+     "caida_vigente_pct": -26.04,
+     "robustez_pct": null,
+     "sharpe_deflactado": null
+    }
+   },
+   {
+    "id": "4cde2669cdc3",
+    "nombre": "Rebotes tras caídas: más de un 8% por debajo de su media de 50 días · cripto · top 3",
+    "familia": "rebote",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-4.16% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:35:41",
+    "descripcion": "Compra más de un 8% por debajo de su media de 50 días, pero dentro de una tendencia alcista, solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -4.16,
+     "sharpe": -0.49,
+     "caida_pct": -36.83,
+     "operaciones_anio": 22.7,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "6815f22dd2b9",
+    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · acciones eeuu · top 15",
+    "familia": "patron",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "las comisiones se comen un 6.52% al año",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:35:39",
+    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, en tendencia (sobre su media de 200 días). · Revisa cada semana, elige hasta 15 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 5.3,
+     "sharpe": 0.34,
+     "caida_pct": -65.2,
+     "operaciones_anio": 581.3,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "ac89d835583f",
+    "nombre": "Momentum: subida en 252 días · acciones europa · top 10",
+    "familia": "momentum",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "las comisiones se comen un 72.27% al año",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:35:19",
+    "descripcion": "Compra subida en 252 días, en tendencia (sobre su media de 200 días). · Revisa cada mes, elige hasta 10 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 25.32,
+     "sharpe": 0.26,
+     "caida_pct": -65.87,
+     "operaciones_anio": 79.9,
+     "periodo": [
+      "2000-12-29",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "298f4a67fc45",
+    "nombre": "Rebotes tras caídas: más de un 5% por debajo de su media de 50 días · acciones eeuu · top 5",
+    "familia": "rebote",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "las comisiones se comen un 30.99% al año",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:35:09",
+    "descripcion": "Compra más de un 5% por debajo de su media de 50 días, pero dentro de una tendencia alcista. · Revisa cada semana, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 16.65,
+     "sharpe": 0.65,
+     "caida_pct": -69.78,
+     "operaciones_anio": 272.1,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "94a621789d90",
+    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · acciones europa · top 10",
+    "familia": "patron",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-18.39% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:34:49",
+    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, en tendencia (sobre su media de 200 días). · Revisa cada semana, elige hasta 10 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -18.39,
+     "sharpe": -1.5,
+     "caida_pct": -99.49,
+     "operaciones_anio": 104.9,
+     "periodo": [
+      "2000-12-29",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "bfb18312df5f",
+    "nombre": "Calendario: subida en 126 días · acciones eeuu · top 15",
+    "familia": "calendario",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "cae demasiado (-46.83%)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:34:28",
+    "descripcion": "Compra subida en 126 días, solo si EUNL está en tendencia, solo de noviembre a abril. · Revisa cada semana, elige hasta 15 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 8.18,
+     "sharpe": 0.57,
+     "caida_pct": -46.83,
+     "operaciones_anio": 125.9,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "f1d605b30573",
+    "nombre": "Datos de empresas: rentables y poco endeudadas · acciones eeuu · top 5",
+    "familia": "empresas",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-0.06% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:34:15",
+    "descripcion": "Compra rentables y poco endeudadas, solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -0.06,
+     "sharpe": 0.07,
+     "caida_pct": -41.89,
+     "operaciones_anio": 17.7,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "b056ffb371da",
+    "nombre": "Momentum: subida en 63 días · acciones europa · top 3",
+    "familia": "momentum",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "las comisiones se comen un 7.67% al año",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:34:08",
+    "descripcion": "Compra subida en 63 días, en tendencia (sobre su media de 200 días). · Revisa cada mes, elige hasta 3 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 8.52,
+     "sharpe": 0.42,
+     "caida_pct": -55.8,
+     "operaciones_anio": 51.2,
+     "periodo": [
+      "2000-12-29",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "2534d1e83960",
+    "nombre": "Rebotes tras caídas: 3 o más días seguidos bajando · cripto · top 3",
+    "familia": "rebote",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-1.0% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:57",
+    "descripcion": "Compra 3 o más días seguidos bajando, pero dentro de una tendencia alcista, solo si EUNL está en tendencia. · Revisa cada día, elige hasta 3 de todo el grupo cripto y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -1.0,
+     "sharpe": -0.1,
+     "caida_pct": -24.86,
+     "operaciones_anio": 87.3,
+     "periodo": [
+      "2018-11-07",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "e5009f856a3a",
+    "nombre": "Rebotes tras caídas: precio por debajo de la banda baja de Bollinger · etf · top 2",
+    "familia": "rebote",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-2.03% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:55",
+    "descripcion": "Compra precio por debajo de la banda baja de Bollinger. · Revisa cada día, elige hasta 2 de IS3N, EUNH, SXRV, EUNK, EUNL, XDWH, IUSN, XDWT y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -2.03,
+     "sharpe": -0.2,
+     "caida_pct": -21.66,
+     "operaciones_anio": 84.6,
+     "periodo": [
+      "2019-04-25",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "2ebecbcea9ab",
+    "nombre": "Calendario: subida en 63 días · acciones europa · top 10",
+    "familia": "calendario",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-8.46% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:54",
+    "descripcion": "Compra subida en 63 días, en tendencia (sobre su media de 200 días), solo si EUNL está en tendencia, solo en el cambio de mes (últimos días y 3 primeros). · Revisa cada semana, elige hasta 10 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -8.46,
+     "sharpe": -1.08,
+     "caida_pct": -90.46,
+     "operaciones_anio": 127.0,
+     "periodo": [
+      "2000-12-29",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "a25069e84e03",
+    "nombre": "Calendario: subida en 126 días · acciones europa · top 10",
+    "familia": "calendario",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "las comisiones se comen un 53.02% al año",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:41",
+    "descripcion": "Compra subida en 126 días, solo en el cambio de mes (últimos días y 1 primeros). · Revisa cada mes, elige hasta 10 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 20.28,
+     "sharpe": 0.25,
+     "caida_pct": -57.75,
+     "operaciones_anio": 107.4,
+     "periodo": [
+      "2000-12-29",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "1ec2adeb6609",
+    "nombre": "Datos de empresas: rentables y poco endeudadas · acciones eeuu · top 3",
+    "familia": "empresas",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "pierde dinero en el pasado (-0.02% al año)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:17",
+    "descripcion": "Compra rentables y poco endeudadas, solo de lunes a miércoles. · Revisa cada semana, elige hasta 3 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": -0.02,
+     "sharpe": -0.22,
+     "caida_pct": -0.87,
+     "operaciones_anio": 1.4,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "0a03be2ae88a",
+    "nombre": "Patrones técnicos: MACD en positivo · etf · top 1",
+    "familia": "patron",
+    "origen": "inventada",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "gana poco para lo que se mueve (Sharpe 0.19)",
+    "creada": "2026-12-22T02:32:23",
+    "actualizada": "2026-12-22T02:33:10",
+    "descripcion": "Compra MACD en positivo, en tendencia (sobre su media de 200 días), solo en el cambio de mes (últimos días y 1 primeros). · Revisa cada semana, elige hasta 1 de EUNL, SXRV, EUNK, XDWH, VWCE, XDWT, IUSN, IS3N y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 0.93,
+     "sharpe": 0.19,
+     "caida_pct": -19.22,
+     "operaciones_anio": 12.8,
+     "periodo": [
+      "2020-07-27",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "0da0dedb97b8",
+    "nombre": "Cruce 30/150 en EUNK · variante 226-2",
+    "familia": "cruce",
+    "origen": "mutacion",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "gana poco para lo que se mueve (Sharpe 0.25)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:33:07",
+    "descripcion": "Invierte en EUNK si su media de 30 días está por encima de la de 150 · Revisa cada semana, elige hasta 1 de EUNK y si no hay ninguno apto va a liquidez.",
+    "padre": "Cruce 30/150 en EUNK",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 2.29,
+     "sharpe": 0.25,
+     "caida_pct": -37.0,
+     "operaciones_anio": 2.9,
+     "periodo": [
+      "2010-10-22",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "9c161474b9dc",
+    "nombre": "Cruce 30/150 en EUNK · variante 226-1",
+    "familia": "cruce",
+    "origen": "mutacion",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "gana poco para lo que se mueve (Sharpe 0.15)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:33:05",
+    "descripcion": "Invierte en EUNK si su media de 30 días está por encima de la de 150 · Revisa cada semana, elige hasta 1 de EUNK y si no hay ninguno apto va a liquidez.",
+    "padre": "Cruce 30/150 en EUNK",
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 1.09,
+     "sharpe": 0.15,
+     "caida_pct": -44.81,
+     "operaciones_anio": 3.2,
+     "periodo": [
+      "2010-10-22",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "04ff7eb343cc",
+    "nombre": "Tendencia IS3N media 200 (semanal) · refugio XEON",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "gana poco para lo que se mueve (Sharpe 0.19)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:32:44",
+    "descripcion": "Invierte en IS3N cuando su precio está por encima de su media de 200 días · Revisa cada semana, elige hasta 1 de IS3N y si no hay ninguno apto va a XEON.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 1.62,
+     "sharpe": 0.19,
+     "caida_pct": -37.27,
+     "operaciones_anio": 9.3,
+     "periodo": [
+      "2015-06-10",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "3d55516b0b77",
+    "nombre": "Tendencia IS3N media 100 (semanal) · refugio EUNH",
+    "familia": "tendencia",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "gana poco para lo que se mueve (Sharpe 0.10)",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:32:42",
+    "descripcion": "Invierte en IS3N cuando su precio está por encima de su media de 100 días · Revisa cada semana, elige hasta 1 de IS3N y si no hay ninguno apto va a EUNH.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 0.5,
+     "sharpe": 0.1,
+     "caida_pct": -41.47,
+     "operaciones_anio": 13.3,
+     "periodo": [
+      "2015-06-10",
+      "2026-12-22"
+     ]
+    }
+   },
+   {
+    "id": "7c7df2e0df74",
+    "nombre": "Momentum accion_eeuu top 5 (252 días)",
+    "familia": "momentum_acciones",
+    "origen": "plantilla",
+    "estado": "descartada",
+    "fase": "investigacion",
+    "motivo": "las comisiones se comen un 32.78% al año",
+    "creada": "2026-12-22T02:32:22",
+    "actualizada": "2026-12-22T02:32:34",
+    "descripcion": "Cada mes elige las 5 acciones de accion_eeuu que más suben en 252 días y siguen en tendencia · Revisa cada mes, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
+    "padre": null,
+    "peso_pct": null,
+    "rapido": {
+     "cagr_pct": 41.12,
+     "sharpe": 1.08,
+     "caida_pct": -55.77,
+     "operaciones_anio": 43.3,
+     "periodo": [
+      "2004-11-26",
+      "2026-12-22"
      ]
     }
    },
@@ -10658,489 +11714,15 @@
      "robustez_pct": null,
      "sharpe_deflactado": null
     }
-   },
-   {
-    "id": "653e0c477570",
-    "nombre": "Datos de empresas: rentables y poco endeudadas · acciones eeuu · top 5",
-    "familia": "empresas",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "examen",
-    "motivo": "solo funciona en el tramo final: en el primer tramo rinde menos que la vigente",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:44",
-    "descripcion": "Compra rentables y poco endeudadas, en tendencia (sobre su media de 200 días). · Revisa cada mes, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 9.53,
-     "sharpe": 0.57,
-     "caida_pct": -33.25,
-     "operaciones_anio": 18.4,
-     "periodo": [
-      "2004-11-26",
-      "2026-12-21"
-     ]
-    },
-    "examen": {
-     "cagr_fuera_pct": 22.27,
-     "cagr_fuera_vigente_pct": 13.78,
-     "caida_pct": -33.25,
-     "caida_vigente_pct": -55.16,
-     "robustez_pct": null,
-     "sharpe_deflactado": null
-    }
-   },
-   {
-    "id": "f4fb6208607f",
-    "nombre": "Tendencia EUNK media 200 (mensual) · refugio 4GLD",
-    "familia": "tendencia",
-    "origen": "plantilla",
-    "estado": "descartada",
-    "fase": "examen",
-    "motivo": "fuera de muestra no mejora a la vigente (9.68% frente a 14.46% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:33",
-    "descripcion": "Invierte en EUNK cuando su precio está por encima de su media de 200 días · Revisa cada mes, elige hasta 1 de EUNK y si no hay ninguno apto va a 4GLD.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 8.35,
-     "sharpe": 0.63,
-     "caida_pct": -22.68,
-     "operaciones_anio": 3.0,
-     "periodo": [
-      "2010-11-17",
-      "2026-12-21"
-     ]
-    },
-    "examen": {
-     "cagr_fuera_pct": 9.68,
-     "cagr_fuera_vigente_pct": 14.46,
-     "caida_pct": -22.68,
-     "caida_vigente_pct": -22.02,
-     "robustez_pct": null,
-     "sharpe_deflactado": null
-    }
-   },
-   {
-    "id": "6eda3d871b52",
-    "nombre": "Rotación todos 126 días top 2 · refugio XEON",
-    "familia": "rotacion",
-    "origen": "plantilla",
-    "estado": "descartada",
-    "fase": "examen",
-    "motivo": "fuera de muestra no mejora a la vigente (7.79% frente a 15.91% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:26",
-    "descripcion": "Cada mes elige los 2 ETF de 'todos' que más han subido en 126 días, si suben · Revisa cada mes, elige hasta 2 de EUNL, VWCE, SXR8, SXRV, EUNK, IS3N, IUSN, XDWT y si no hay ninguno apto va a XEON.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 11.18,
-     "sharpe": 0.7,
-     "caida_pct": -25.83,
-     "operaciones_anio": 17.8,
-     "periodo": [
-      "2020-07-27",
-      "2026-12-21"
-     ]
-    },
-    "examen": {
-     "cagr_fuera_pct": 7.79,
-     "cagr_fuera_vigente_pct": 15.91,
-     "caida_pct": -25.83,
-     "caida_vigente_pct": -25.59,
-     "robustez_pct": null,
-     "sharpe_deflactado": null
-    }
-   },
-   {
-    "id": "3193735af544",
-    "nombre": "Momentum: subida en 126 días · etf · top 1",
-    "familia": "momentum",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "examen",
-    "motivo": "solo funciona en el tramo final: en el primer tramo rinde menos que la vigente",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:22",
-    "descripcion": "Compra subida en 126 días. · Revisa cada semana, elige hasta 1 de EUNL, 4GLD, IUSN, XDWT, SXRV, EUNK, XDWH, EUNH y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 12.71,
-     "sharpe": 0.72,
-     "caida_pct": -27.47,
-     "operaciones_anio": 16.1,
-     "periodo": [
-      "2019-04-25",
-      "2026-12-21"
-     ]
-    },
-    "examen": {
-     "cagr_fuera_pct": 24.64,
-     "cagr_fuera_vigente_pct": 19.63,
-     "caida_pct": -27.47,
-     "caida_vigente_pct": -25.53,
-     "robustez_pct": null,
-     "sharpe_deflactado": null
-    }
-   },
-   {
-    "id": "c792042c6533",
-    "nombre": "Cruce 30/150 en SXRV · refugio XEON",
-    "familia": "cruce",
-    "origen": "plantilla",
-    "estado": "descartada",
-    "fase": "examen",
-    "motivo": "fuera de muestra no mejora a la vigente (12.85% frente a 13.99% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:18",
-    "descripcion": "Invierte en SXRV si su media de 30 días está por encima de la de 150 · Revisa cada semana, elige hasta 1 de SXRV y si no hay ninguno apto va a XEON.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 13.1,
-     "sharpe": 0.84,
-     "caida_pct": -27.8,
-     "operaciones_anio": 3.4,
-     "periodo": [
-      "2011-05-11",
-      "2026-12-21"
-     ]
-    },
-    "examen": {
-     "cagr_fuera_pct": 12.85,
-     "cagr_fuera_vigente_pct": 13.99,
-     "caida_pct": -27.8,
-     "caida_vigente_pct": -23.17,
-     "robustez_pct": null,
-     "sharpe_deflactado": null
-    }
-   },
-   {
-    "id": "516524e623f5",
-    "nombre": "Tendencia SXRV media 150 (semanal) · refugio 4GLD",
-    "familia": "tendencia",
-    "origen": "plantilla",
-    "estado": "descartada",
-    "fase": "examen",
-    "motivo": "fuera de muestra no mejora a la vigente (13.82% frente a 13.99% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:09",
-    "descripcion": "Invierte en SXRV cuando su precio está por encima de su media de 150 días · Revisa cada semana, elige hasta 1 de SXRV y si no hay ninguno apto va a 4GLD.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 15.17,
-     "sharpe": 0.89,
-     "caida_pct": -26.39,
-     "operaciones_anio": 7.0,
-     "periodo": [
-      "2011-05-11",
-      "2026-12-21"
-     ]
-    },
-    "examen": {
-     "cagr_fuera_pct": 13.82,
-     "cagr_fuera_vigente_pct": 13.99,
-     "caida_pct": -26.39,
-     "caida_vigente_pct": -23.17,
-     "robustez_pct": null,
-     "sharpe_deflactado": null
-    }
-   },
-   {
-    "id": "4cfa109c9b7e",
-    "nombre": "Datos de empresas: rentables y poco endeudadas · acciones eeuu · top 15",
-    "familia": "empresas",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "pierde dinero en el pasado (-0.84% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:11:01",
-    "descripcion": "Compra rentables y poco endeudadas, solo si EUNL está en tendencia, solo en el cambio de mes (últimos días y 1 primeros). · Revisa cada semana, elige hasta 15 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": -0.84,
-     "sharpe": -0.13,
-     "caida_pct": -33.57,
-     "operaciones_anio": 108.8,
-     "periodo": [
-      "2004-11-26",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "598ba9723105",
-    "nombre": "Patrones técnicos: MACD en positivo · acciones eeuu · top 15",
-    "familia": "patron",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "las comisiones se comen un 5.78% al año",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:51",
-    "descripcion": "Compra MACD en positivo, solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 15 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 5.79,
-     "sharpe": 0.44,
-     "caida_pct": -43.64,
-     "operaciones_anio": 610.8,
-     "periodo": [
-      "2004-11-26",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "5f9d2b9e524b",
-    "nombre": "Datos de empresas: margen alto y ventas creciendo · acciones eeuu · top 5",
-    "familia": "empresas",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "gana poco para lo que se mueve (Sharpe 0.16)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:46",
-    "descripcion": "Compra margen alto y ventas creciendo, solo si EUNL está en tendencia, solo de noviembre a abril. · Revisa cada semana, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 1.22,
-     "sharpe": 0.16,
-     "caida_pct": -37.72,
-     "operaciones_anio": 34.3,
-     "periodo": [
-      "2004-11-26",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "a67860c3a4b2",
-    "nombre": "Rebotes tras caídas: precio por debajo de la banda baja de Bollinger · acciones eeuu · top 15",
-    "familia": "rebote",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "las comisiones se comen un 5.87% al año",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:44",
-    "descripcion": "Compra precio por debajo de la banda baja de Bollinger, pero dentro de una tendencia alcista. · Revisa cada día, elige hasta 15 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": -26.84,
-     "sharpe": -1.93,
-     "caida_pct": -99.92,
-     "operaciones_anio": 573.0,
-     "periodo": [
-      "2004-11-26",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "46fc8af460a2",
-    "nombre": "Rebotes tras caídas: más de un 5% por debajo de su media de 50 días · acciones europa · top 15",
-    "familia": "rebote",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "las comisiones se comen un 12.15% al año",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:36",
-    "descripcion": "Compra más de un 5% por debajo de su media de 50 días, pero dentro de una tendencia alcista. · Revisa cada semana, elige hasta 15 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": -16.45,
-     "sharpe": -0.64,
-     "caida_pct": -99.49,
-     "operaciones_anio": 249.6,
-     "periodo": [
-      "2000-12-29",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "0b875277f0a6",
-    "nombre": "Momentum: subida en 126 días · acciones europa · top 15",
-    "familia": "momentum",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "las comisiones se comen un 24.26% al año",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:32",
-    "descripcion": "Compra subida en 126 días, en tendencia (sobre su media de 200 días), solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 15 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 11.37,
-     "sharpe": 0.22,
-     "caida_pct": -32.51,
-     "operaciones_anio": 203.4,
-     "periodo": [
-      "2000-12-29",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "d9a1789e2934",
-    "nombre": "Rebotes tras caídas: más de un 8% por debajo de su media de 50 días · acciones europa · top 15",
-    "familia": "rebote",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "pierde dinero en el pasado (-2.89% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:25",
-    "descripcion": "Compra más de un 8% por debajo de su media de 50 días, pero dentro de una tendencia alcista, solo en el cambio de mes (últimos días y 1 primeros). · Revisa cada semana, elige hasta 15 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": -2.89,
-     "sharpe": -0.26,
-     "caida_pct": -67.15,
-     "operaciones_anio": 26.0,
-     "periodo": [
-      "2000-12-29",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "a637d1f8e0ef",
-    "nombre": "Patrones técnicos: MACD en positivo · etf · top 1",
-    "familia": "patron",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "gana poco para lo que se mueve (Sharpe 0.12)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:21",
-    "descripcion": "Compra MACD en positivo, solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 1 de IS3N, 4GLD, XDWT, VWCE, SXR8, EUNL, IUSN, XDWS y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 0.63,
-     "sharpe": 0.12,
-     "caida_pct": -26.69,
-     "operaciones_anio": 47.6,
-     "periodo": [
-      "2020-07-27",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "44e7779727ca",
-    "nombre": "Momentum: subida en 126 días · acciones europa · top 5",
-    "familia": "momentum",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "gana poco para lo que se mueve (Sharpe 0.27)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:20",
-    "descripcion": "Compra subida en 126 días, en tendencia (sobre su media de 200 días), solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 5 de todo el grupo accion_europa y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 3.31,
-     "sharpe": 0.27,
-     "caida_pct": -45.73,
-     "operaciones_anio": 81.2,
-     "periodo": [
-      "2000-12-29",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "1cd712c1b690",
-    "nombre": "Patrones técnicos: volatilidad más baja de lo normal y subiendo · etf · top 1",
-    "familia": "patron",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "pierde dinero en el pasado (-0.09% al año)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:18",
-    "descripcion": "Compra volatilidad más baja de lo normal y subiendo, solo de lunes a miércoles. · Revisa cada semana, elige hasta 1 de 4GLD, SXR8, EUNL, SXRV, VWCE, XDWH, EUNH, XDWS y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": -0.09,
-     "sharpe": -0.95,
-     "caida_pct": -0.58,
-     "operaciones_anio": 0.9,
-     "periodo": [
-      "2020-07-27",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "d3d453fca02e",
-    "nombre": "Rebotes tras caídas: RSI de 2 días por debajo de 10 · acciones eeuu · top 5",
-    "familia": "rebote",
-    "origen": "inventada",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "gana poco para lo que se mueve (Sharpe 0.20)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:17",
-    "descripcion": "Compra RSI de 2 días por debajo de 10, pero dentro de una tendencia alcista, solo si EUNL está en tendencia. · Revisa cada semana, elige hasta 5 de todo el grupo accion_eeuu y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 1.98,
-     "sharpe": 0.2,
-     "caida_pct": -41.83,
-     "operaciones_anio": 266.2,
-     "periodo": [
-      "2004-11-26",
-      "2026-12-21"
-     ]
-    }
-   },
-   {
-    "id": "6c44a4f2d2be",
-    "nombre": "Cruce 30/150 en IUSN",
-    "familia": "cruce",
-    "origen": "plantilla",
-    "estado": "descartada",
-    "fase": "investigacion",
-    "motivo": "gana poco para lo que se mueve (Sharpe 0.11)",
-    "creada": "2026-12-21T21:10:08",
-    "actualizada": "2026-12-21T21:10:12",
-    "descripcion": "Invierte en IUSN si su media de 30 días está por encima de la de 150 · Revisa cada semana, elige hasta 1 de IUSN y si no hay ninguno apto va a liquidez.",
-    "padre": null,
-    "peso_pct": null,
-    "rapido": {
-     "cagr_pct": 0.57,
-     "sharpe": 0.11,
-     "caida_pct": -35.47,
-     "operaciones_anio": 2.2,
-     "periodo": [
-      "2019-04-25",
-      "2026-12-21"
-     ]
-    }
    }
   ],
   "eventos": [
+   {
+    "id": 4,
+    "fecha": "2026-12-22T02:41:11",
+    "tipo": "NOCHE",
+    "mensaje": "39 ideas nuevas · 39 investigadas (20 prometedoras) · 15 examinadas (0 aprobadas) en 8.8 min"
+   },
    {
     "id": 3,
     "fecha": "2026-12-21T21:18:05",
@@ -11200,7 +11782,7 @@
  },
  "ultimo_ciclo": "2026-12-21T21:19:10 (ok)",
  "intradia": {
-  "activo": true
+  "activo": false
  },
  "cartera": {
   "fecha": "2026-12-21T21:19:08",
@@ -11213,165 +11795,165 @@
   "importe": 5000.0
  },
  "tipos": {
-  "VLO": "accion",
-  "SGRO.L": "accion",
-  "DSFIR.AS": "accion",
-  "PSX": "accion",
-  "MO": "accion",
-  "FDX": "accion",
-  "WST": "accion",
-  "MRK": "accion",
+  "BNZL.L": "accion",
+  "COP": "accion",
+  "BNY": "accion",
+  "SN": "accion",
+  "RWE.DE": "accion",
+  "SPM.MI": "accion",
+  "WELL": "accion",
   "ITRK.L": "accion",
-  "UU.L": "accion",
-  "APA": "accion",
-  "HPE": "accion",
-  "LLY": "accion",
+  "G.MI": "accion",
+  "DB1.DE": "accion",
+  "CAH": "accion",
+  "BAYN.DE": "accion",
+  "BMPS.MI": "accion",
   "CVX": "accion",
-  "AIZ": "accion",
+  "CSX": "accion",
+  "NN.AS": "accion",
+  "TRGP": "accion",
+  "IBE.MC": "accion",
+  "HPE": "accion",
+  "BBY.L": "accion",
+  "UNI.MC": "accion",
+  "APA": "accion",
+  "SLHN.SW": "accion",
+  "VTRS": "accion",
+  "CCC.L": "accion",
+  "ENI.MI": "accion",
+  "IVZ": "accion",
+  "MB.MI": "accion",
+  "UU.L": "accion",
+  "KIM": "accion",
+  "TTE.PA": "accion",
+  "KO": "accion",
+  "HSX.L": "accion",
+  "UNI.MI": "accion",
+  "TGT": "accion",
+  "CHD": "accion",
+  "WST": "accion",
+  "SGRO.L": "accion",
+  "SDZ.SW": "accion",
+  "IUSN": "etf",
+  "TRV": "accion",
+  "SHELL.AS": "accion",
+  "HST": "accion",
+  "EXPD": "accion",
+  "DGX": "accion",
+  "PSX": "accion",
+  "BDX": "accion",
+  "SJM": "accion",
+  "ENG.MC": "accion",
+  "LH": "accion",
+  "ERF.PA": "accion",
+  "MPC": "accion",
+  "REP.MC": "accion",
+  "BEN": "accion",
+  "EZJ.L": "accion",
+  "MNST": "accion",
+  "TXN": "accion",
+  "JNJ": "accion",
+  "AI.PA": "accion",
+  "DSFIR.AS": "accion",
+  "EVRG": "accion",
+  "MRNA": "accion",
+  "ELE.MC": "accion",
+  "MSI": "accion",
+  "FDX": "accion",
   "ABN.AS": "accion",
+  "DCC.L": "accion",
+  "ILMN": "accion",
+  "CRDA.L": "accion",
   "NUE": "accion",
   "BGEO.L": "accion",
-  "CNC": "accion",
-  "CCC.L": "accion",
-  "CRDA.L": "accion",
-  "IVZ": "accion",
-  "EVRG": "accion",
-  "SN": "accion",
-  "SLHN.SW": "accion",
-  "KO": "accion",
-  "ERF.PA": "accion",
-  "G.MI": "accion",
-  "BEN": "accion",
-  "WELL": "accion",
-  "TTE.PA": "accion",
-  "AI.PA": "accion",
-  "BMPS.MI": "accion",
   "NDSN": "accion",
+  "MO": "accion",
   "ASRNL.AS": "accion",
-  "TXN": "accion",
-  "HSX.L": "accion",
-  "TRV": "accion",
-  "CHD": "accion",
-  "MB.MI": "accion",
-  "BAYN.DE": "accion",
-  "IBE.MC": "accion",
-  "DCC.L": "accion",
-  "UNI.MC": "accion",
-  "MNST": "accion",
-  "MRNA": "accion",
-  "SJM": "accion",
-  "MSI": "accion",
-  "SHELL.AS": "accion",
-  "EZJ.L": "accion",
-  "BDX": "accion",
-  "BNZL.L": "accion",
-  "DB1.DE": "accion",
-  "NN.AS": "accion",
-  "JNJ": "accion",
-  "SDZ.SW": "accion",
-  "HST": "accion",
-  "BBY.L": "accion",
-  "CSX": "accion",
-  "LH": "accion",
-  "VTRS": "accion",
-  "ENG.MC": "accion",
-  "SPM.MI": "accion",
-  "IUSN": "etf",
-  "BNY": "accion",
-  "KIM": "accion",
-  "REP.MC": "accion",
-  "MPC": "accion",
-  "ELE.MC": "accion",
-  "CAH": "accion",
-  "COP": "accion",
-  "DGX": "accion",
-  "TGT": "accion",
-  "ENI.MI": "accion",
-  "EXPD": "accion",
-  "RWE.DE": "accion",
-  "UNI.MI": "accion",
-  "TRGP": "accion",
-  "ILMN": "accion"
+  "CNC": "accion",
+  "AIZ": "accion",
+  "LLY": "accion",
+  "MRK": "accion",
+  "VLO": "accion"
  },
  "nombres": {
-  "VLO": "Valero Energy",
-  "SGRO.L": "Segro",
-  "DSFIR.AS": "DSM Firmenich AG",
-  "PSX": "Phillips 66",
-  "MO": "Altria",
-  "FDX": "FedEx",
-  "WST": "West Pharmaceutical Services",
-  "MRK": "Merck & Co.",
+  "BNZL.L": "Bunzl",
+  "COP": "ConocoPhillips",
+  "BNY": "BNY Mellon",
+  "SN": "SharkNinja",
+  "RWE.DE": "RWE",
+  "SPM.MI": "Saipem",
+  "WELL": "Welltower",
   "ITRK.L": "Intertek",
-  "UU.L": "United Utilities",
-  "APA": "APA Corporation",
-  "HPE": "Hewlett Packard Enterprise",
-  "LLY": "Lilly (Eli)",
+  "G.MI": "Generali",
+  "DB1.DE": "Deutsche Börse",
+  "CAH": "Cardinal Health",
+  "BAYN.DE": "Bayer",
+  "BMPS.MI": "Banca Monte dei Paschi di Siena",
   "CVX": "Chevron Corporation",
-  "AIZ": "Assurant",
+  "CSX": "CSX Corporation",
+  "NN.AS": "NN Group",
+  "TRGP": "Targa Resources",
+  "IBE.MC": "Iberdrola",
+  "HPE": "Hewlett Packard Enterprise",
+  "BBY.L": "Balfour Beatty",
+  "UNI.MC": "Unicaja",
+  "APA": "APA Corporation",
+  "SLHN.SW": "Swiss Life Holding AG",
+  "VTRS": "Viatris",
+  "CCC.L": "Computacenter",
+  "ENI.MI": "Eni",
+  "IVZ": "Invesco",
+  "MB.MI": "Mediobanca",
+  "UU.L": "United Utilities",
+  "KIM": "Kimco Realty",
+  "TTE.PA": "TotalEnergies",
+  "KO": "Coca-Cola Company (The)",
+  "HSX.L": "Hiscox",
+  "UNI.MI": "Unipol",
+  "TGT": "Target Corporation",
+  "CHD": "Church & Dwight",
+  "WST": "West Pharmaceutical Services",
+  "SGRO.L": "Segro",
+  "SDZ.SW": "Sandoz",
+  "IUSN": "iShares MSCI World Small Cap UCITS ETF (Acc)",
+  "TRV": "Travelers Companies (The)",
+  "SHELL.AS": "Shell plc",
+  "HST": "Host Hotels & Resorts",
+  "EXPD": "Expeditors International",
+  "DGX": "Quest Diagnostics",
+  "PSX": "Phillips 66",
+  "BDX": "Becton Dickinson",
+  "SJM": "J.M. Smucker Company (The)",
+  "ENG.MC": "Enagás",
+  "LH": "Labcorp",
+  "ERF.PA": "Eurofins Scientific",
+  "MPC": "Marathon Petroleum",
+  "REP.MC": "Repsol",
+  "BEN": "Franklin Resources",
+  "EZJ.L": "EasyJet",
+  "MNST": "Monster Beverage",
+  "TXN": "Texas Instruments",
+  "JNJ": "Johnson & Johnson",
+  "AI.PA": "Air Liquide",
+  "DSFIR.AS": "DSM Firmenich AG",
+  "EVRG": "Evergy",
+  "MRNA": "Moderna",
+  "ELE.MC": "Endesa",
+  "MSI": "Motorola Solutions",
+  "FDX": "FedEx",
   "ABN.AS": "ABN AMRO",
+  "DCC.L": "DCC Energy",
+  "ILMN": "Illumina, Inc.",
+  "CRDA.L": "Croda International",
   "NUE": "Nucor",
   "BGEO.L": "Lion Finance Group",
-  "CNC": "Centene Corporation",
-  "CCC.L": "Computacenter",
-  "CRDA.L": "Croda International",
-  "IVZ": "Invesco",
-  "EVRG": "Evergy",
-  "SN": "SharkNinja",
-  "SLHN.SW": "Swiss Life Holding AG",
-  "KO": "Coca-Cola Company (The)",
-  "ERF.PA": "Eurofins Scientific",
-  "G.MI": "Generali",
-  "BEN": "Franklin Resources",
-  "WELL": "Welltower",
-  "TTE.PA": "TotalEnergies",
-  "AI.PA": "Air Liquide",
-  "BMPS.MI": "Banca Monte dei Paschi di Siena",
   "NDSN": "Nordson Corporation",
+  "MO": "Altria",
   "ASRNL.AS": "ASR Nederland",
-  "TXN": "Texas Instruments",
-  "HSX.L": "Hiscox",
-  "TRV": "Travelers Companies (The)",
-  "CHD": "Church & Dwight",
-  "MB.MI": "Mediobanca",
-  "BAYN.DE": "Bayer",
-  "IBE.MC": "Iberdrola",
-  "DCC.L": "DCC Energy",
-  "UNI.MC": "Unicaja",
-  "MNST": "Monster Beverage",
-  "MRNA": "Moderna",
-  "SJM": "J.M. Smucker Company (The)",
-  "MSI": "Motorola Solutions",
-  "SHELL.AS": "Shell plc",
-  "EZJ.L": "EasyJet",
-  "BDX": "Becton Dickinson",
-  "BNZL.L": "Bunzl",
-  "DB1.DE": "Deutsche Börse",
-  "NN.AS": "NN Group",
-  "JNJ": "Johnson & Johnson",
-  "SDZ.SW": "Sandoz",
-  "HST": "Host Hotels & Resorts",
-  "BBY.L": "Balfour Beatty",
-  "CSX": "CSX Corporation",
-  "LH": "Labcorp",
-  "VTRS": "Viatris",
-  "ENG.MC": "Enagás",
-  "SPM.MI": "Saipem",
-  "IUSN": "iShares MSCI World Small Cap UCITS ETF (Acc)",
-  "BNY": "BNY Mellon",
-  "KIM": "Kimco Realty",
-  "REP.MC": "Repsol",
-  "MPC": "Marathon Petroleum",
-  "ELE.MC": "Endesa",
-  "CAH": "Cardinal Health",
-  "COP": "ConocoPhillips",
-  "DGX": "Quest Diagnostics",
-  "TGT": "Target Corporation",
-  "ENI.MI": "Eni",
-  "EXPD": "Expeditors International",
-  "RWE.DE": "RWE",
-  "UNI.MI": "Unipol",
-  "TRGP": "Targa Resources",
-  "ILMN": "Illumina, Inc."
+  "CNC": "Centene Corporation",
+  "AIZ": "Assurant",
+  "LLY": "Lilly (Eli)",
+  "MRK": "Merck & Co.",
+  "VLO": "Valero Energy"
  }
 }
