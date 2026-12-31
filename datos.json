@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T02:41:35",
+ "generado": "2026-12-31T17:17:51",
  "modo": "PRÁCTICA",
  "broker": "simulado",
  "estrategia": {
@@ -27,11 +27,11 @@
   "_ayuda": "tipo: multiactivo (todo el universo, posiciones sin límite según coste), tendencia o dual (solo los ETF de rol riesgo). confianza_momentum: qué parte del momentum se espera ganar (prudente = 0.3)."
  },
  "resumen": {
-  "valor": 5000.0,
+  "valor": 4987.04,
   "inicial": 5000.0,
   "maximo": 5000.0,
-  "rentabilidad_pct": 0.0,
-  "caida_desde_maximo_pct": 0.0,
+  "rentabilidad_pct": -0.26,
+  "caida_desde_maximo_pct": -0.26,
   "comisiones": 56.81,
   "num_operaciones": 63
  },
@@ -132,6 +132,10 @@
   {
    "f": "2026-12-30",
    "v": 5000.0
+  },
+  {
+   "f": "2026-12-31",
+   "v": 4987.04
   }
  ],
  "operaciones": [
@@ -724,6 +728,1582 @@
   }
  ],
  "decisiones": [
+  {
+   "fecha": "2026-12-31",
+   "estrategia": "multiactivo",
+   "activos": [
+    {
+     "simbolo": "APA",
+     "precio": 40.5584,
+     "rol": "extra",
+     "media": 35.8016,
+     "distancia_media_pct": 13.29,
+     "momentum_pct": 89.24
+    },
+    {
+     "simbolo": "BNY",
+     "precio": 131.6493,
+     "rol": "extra",
+     "media": 127.5283,
+     "distancia_media_pct": 3.23,
+     "momentum_pct": 27.16
+    },
+    {
+     "simbolo": "CAH",
+     "precio": 264.8788,
+     "rol": "extra",
+     "media": 206.3203,
+     "distancia_media_pct": 28.38,
+     "momentum_pct": 49.42
+    },
+    {
+     "simbolo": "CNC",
+     "precio": 60.9039,
+     "rol": "extra",
+     "media": 53.9719,
+     "distancia_media_pct": 12.84,
+     "momentum_pct": 55.28
+    },
+    {
+     "simbolo": "CVX",
+     "precio": 202.5886,
+     "rol": "extra",
+     "media": 173.0599,
+     "distancia_media_pct": 17.06,
+     "momentum_pct": 49.5
+    },
+    {
+     "simbolo": "CSX",
+     "precio": 46.6715,
+     "rol": "extra",
+     "media": 42.1041,
+     "distancia_media_pct": 10.85,
+     "momentum_pct": 54.64
+    },
+    {
+     "simbolo": "EVRG",
+     "precio": 78.207,
+     "rol": "extra",
+     "media": 72.4398,
+     "distancia_media_pct": 7.96,
+     "momentum_pct": 27.62
+    },
+    {
+     "simbolo": "EXPD",
+     "precio": 192.8985,
+     "rol": "extra",
+     "media": 155.8227,
+     "distancia_media_pct": 23.79,
+     "momentum_pct": 41.35
+    },
+    {
+     "simbolo": "FDX",
+     "precio": 293.0738,
+     "rol": "extra",
+     "media": 272.6964,
+     "distancia_media_pct": 7.47,
+     "momentum_pct": 38.65
+    },
+    {
+     "simbolo": "BEN",
+     "precio": 28.7609,
+     "rol": "extra",
+     "media": 27.8025,
+     "distancia_media_pct": 3.45,
+     "momentum_pct": 37.41
+    },
+    {
+     "simbolo": "DGX",
+     "precio": 257.7343,
+     "rol": "extra",
+     "media": 199.5577,
+     "distancia_media_pct": 29.15,
+     "momentum_pct": 69.13
+    },
+    {
+     "simbolo": "BAYN.DE",
+     "precio": 55.74,
+     "rol": "extra",
+     "media": 46.2455,
+     "distancia_media_pct": 20.53,
+     "momentum_pct": 43.54
+    },
+    {
+     "simbolo": "ELE.MC",
+     "precio": 44.06,
+     "rol": "extra",
+     "media": 40.309,
+     "distancia_media_pct": 9.31,
+     "momentum_pct": 51.25
+    },
+    {
+     "simbolo": "ENG.MC",
+     "precio": 17.6,
+     "rol": "extra",
+     "media": 16.7018,
+     "distancia_media_pct": 5.38,
+     "momentum_pct": 37.01
+    },
+    {
+     "simbolo": "BBY.L",
+     "precio": 11.6843,
+     "rol": "extra",
+     "media": 10.1523,
+     "distancia_media_pct": 15.09,
+     "momentum_pct": 42.3
+    },
+    {
+     "simbolo": "CCC.L",
+     "precio": 63.1375,
+     "rol": "extra",
+     "media": 53.6005,
+     "distancia_media_pct": 17.79,
+     "momentum_pct": 73.03
+    },
+    {
+     "simbolo": "CRDA.L",
+     "precio": 49.1524,
+     "rol": "extra",
+     "media": 38.6718,
+     "distancia_media_pct": 27.1,
+     "momentum_pct": 56.91
+    },
+    {
+     "simbolo": "DCC.L",
+     "precio": 77.7955,
+     "rol": "extra",
+     "media": 72.1343,
+     "distancia_media_pct": 7.85,
+     "momentum_pct": 54.34
+    },
+    {
+     "simbolo": "EZJ.L",
+     "precio": 8.3503,
+     "rol": "extra",
+     "media": 6.8405,
+     "distancia_media_pct": 22.07,
+     "momentum_pct": 47.9
+    },
+    {
+     "simbolo": "BGEO.L",
+     "precio": 166.4043,
+     "rol": "extra",
+     "media": 141.7197,
+     "distancia_media_pct": 17.42,
+     "momentum_pct": 54.24
+    },
+    {
+     "simbolo": "ABN.AS",
+     "precio": 38.9,
+     "rol": "extra",
+     "media": 36.9891,
+     "distancia_media_pct": 5.17,
+     "momentum_pct": 32.52
+    },
+    {
+     "simbolo": "ASRNL.AS",
+     "precio": 82.94,
+     "rol": "extra",
+     "media": 69.7729,
+     "distancia_media_pct": 18.87,
+     "momentum_pct": 44.49
+    },
+    {
+     "simbolo": "DSFIR.AS",
+     "precio": 119.75,
+     "rol": "extra",
+     "media": 88.5917,
+     "distancia_media_pct": 35.17,
+     "momentum_pct": 85.96
+    },
+    {
+     "simbolo": "BMPS.MI",
+     "precio": 11.116,
+     "rol": "extra",
+     "media": 10.4472,
+     "distancia_media_pct": 6.4,
+     "momentum_pct": 31.52
+    },
+    {
+     "simbolo": "ENI.MI",
+     "precio": 25.1,
+     "rol": "extra",
+     "media": 22.8793,
+     "distancia_media_pct": 9.71,
+     "momentum_pct": 62.89
+    }
+   ],
+   "estrategia_vigente": {
+    "id": "base",
+    "nombre": "Base: multiactivo (ETF, acciones y cripto)",
+    "origen": "config",
+    "descripcion": "La estrategia configurada en config.json",
+    "activos": [
+     "ABN.AS",
+     "APA",
+     "ASRNL.AS",
+     "BAYN.DE",
+     "BBY.L",
+     "BEN",
+     "BGEO.L",
+     "BMPS.MI",
+     "BNY",
+     "CAH",
+     "CCC.L",
+     "CNC",
+     "CRDA.L",
+     "CSX",
+     "CVX",
+     "DCC.L",
+     "DGX",
+     "DSFIR.AS",
+     "ELE.MC",
+     "ENG.MC",
+     "ENI.MI",
+     "EVRG",
+     "EXPD",
+     "EZJ.L",
+     "FDX",
+     "G.MI",
+     "HPE",
+     "HST",
+     "IBE.MC",
+     "ILMN",
+     "ITRK.L",
+     "IUSN",
+     "IVZ",
+     "JNJ",
+     "KO",
+     "LLY",
+     "MB.MI",
+     "MNST",
+     "MPC",
+     "MRK",
+     "MRNA",
+     "MSI",
+     "NDSN",
+     "NN.AS",
+     "NUE",
+     "PSX",
+     "PTC",
+     "REP.MC",
+     "RWE.DE",
+     "SDZ.SW",
+     "SGRO.L",
+     "SHELL.AS",
+     "SLHN.SW",
+     "SN",
+     "SPM.MI",
+     "TGT",
+     "TRGP",
+     "TRV",
+     "TTE.PA",
+     "TXN",
+     "UNI.MC",
+     "UNI.MI",
+     "VLO",
+     "VTRS",
+     "WELL"
+    ],
+    "componentes": [
+     {
+      "id": "base",
+      "nombre": "Base: multiactivo (ETF, acciones y cripto)",
+      "peso_pct": 100.0,
+      "familia": "base",
+      "descripcion": "Estrategia de config.json"
+     }
+    ]
+   },
+   "analisis": {
+    "analizados": 824,
+    "con_historia": 820,
+    "en_tendencia": 490,
+    "mantenidos": 64,
+    "nuevos": 1,
+    "descartados_por_coste": 425,
+    "ejemplos_descartados": [
+     {
+      "simbolo": "BNZL.L",
+      "ventaja_pct": 3.73,
+      "coste_pct": 3.31,
+      "importe": 90.83
+     },
+     {
+      "simbolo": "HSX.L",
+      "ventaja_pct": 3.68,
+      "coste_pct": 3.4,
+      "importe": 88.68
+     },
+     {
+      "simbolo": "AI.PA",
+      "ventaja_pct": 2.81,
+      "coste_pct": 2.67,
+      "importe": 110.16
+     },
+     {
+      "simbolo": "DB1.DE",
+      "ventaja_pct": 4.25,
+      "coste_pct": 3.49,
+      "importe": 71.65
+     },
+     {
+      "simbolo": "UU.L",
+      "ventaja_pct": 2.98,
+      "coste_pct": 3.25,
+      "importe": 92.92
+     },
+     {
+      "simbolo": "LH",
+      "ventaja_pct": 4.7,
+      "coste_pct": 1.18,
+      "importe": 59.08
+     },
+     {
+      "simbolo": "AMGN",
+      "ventaja_pct": 4.8,
+      "coste_pct": 1.22,
+      "importe": 57.56
+     },
+     {
+      "simbolo": "VRSN",
+      "ventaja_pct": 3.56,
+      "coste_pct": 0.92,
+      "importe": 76.32
+     },
+     {
+      "simbolo": "CCEP.L",
+      "ventaja_pct": 3.32,
+      "coste_pct": 3.62,
+      "importe": 81.41
+     },
+     {
+      "simbolo": "DELL",
+      "ventaja_pct": 16.81,
+      "coste_pct": 2.06,
+      "importe": 15.94
+     },
+     {
+      "simbolo": "AIZ",
+      "ventaja_pct": 3.44,
+      "coste_pct": 0.92,
+      "importe": 76.44
+     },
+     {
+      "simbolo": "ENX.PA",
+      "ventaja_pct": 3.84,
+      "coste_pct": 4.21,
+      "importe": 65.55
+     },
+     {
+      "simbolo": "IMCD.AS",
+      "ventaja_pct": 3.41,
+      "coste_pct": 3.46,
+      "importe": 72.64
+     },
+     {
+      "simbolo": "EG",
+      "ventaja_pct": 3.45,
+      "coste_pct": 0.99,
+      "importe": 70.77
+     },
+     {
+      "simbolo": "BDX",
+      "ventaja_pct": 3.69,
+      "coste_pct": 1.06,
+      "importe": 66.27
+     }
+    ],
+    "elegidos": [
+     {
+      "simbolo": "ITRK.L",
+      "tipo": "accion",
+      "peso_pct": 6.51,
+      "puntuacion": 6.75,
+      "momentum_pct": 33.7,
+      "ventaja_pct": 2.53,
+      "coste_pct": 1.35,
+      "nuevo": false
+     },
+     {
+      "simbolo": "DCC.L",
+      "tipo": "accion",
+      "peso_pct": 6.51,
+      "puntuacion": 10.84,
+      "momentum_pct": 54.2,
+      "ventaja_pct": 4.07,
+      "coste_pct": 1.35,
+      "nuevo": false
+     },
+     {
+      "simbolo": "EZJ.L",
+      "tipo": "accion",
+      "peso_pct": 5.5,
+      "puntuacion": 7.92,
+      "momentum_pct": 46.9,
+      "ventaja_pct": 3.52,
+      "coste_pct": 1.5,
+      "nuevo": false
+     },
+     {
+      "simbolo": "PTC",
+      "tipo": "accion",
+      "peso_pct": 4.78,
+      "puntuacion": 3.66,
+      "momentum_pct": 24.9,
+      "ventaja_pct": 1.87,
+      "coste_pct": 0.35,
+      "nuevo": true
+     },
+     {
+      "simbolo": "SGRO.L",
+      "tipo": "accion",
+      "peso_pct": 2.27,
+      "puntuacion": 2.27,
+      "momentum_pct": 32.5,
+      "ventaja_pct": 2.44,
+      "coste_pct": 2.81,
+      "nuevo": false
+     },
+     {
+      "simbolo": "IBE.MC",
+      "tipo": "accion",
+      "peso_pct": 2.21,
+      "puntuacion": 2.17,
+      "momentum_pct": 31.9,
+      "ventaja_pct": 2.4,
+      "coste_pct": 2.53,
+      "nuevo": false
+     },
+     {
+      "simbolo": "IUSN",
+      "tipo": "etf",
+      "peso_pct": 2.06,
+      "puntuacion": 0.91,
+      "momentum_pct": 14.4,
+      "ventaja_pct": 1.08,
+      "coste_pct": 2.47,
+      "nuevo": false
+     },
+     {
+      "simbolo": "EVRG",
+      "tipo": "accion",
+      "peso_pct": 1.99,
+      "puntuacion": 1.99,
+      "momentum_pct": 32.5,
+      "ventaja_pct": 2.44,
+      "coste_pct": 0.75,
+      "nuevo": false
+     },
+     {
+      "simbolo": "CRDA.L",
+      "tipo": "accion",
+      "peso_pct": 1.96,
+      "puntuacion": 3.11,
+      "momentum_pct": 51.6,
+      "ventaja_pct": 3.87,
+      "coste_pct": 3.18,
+      "nuevo": false
+     },
+     {
+      "simbolo": "SLHN.SW",
+      "tipo": "accion",
+      "peso_pct": 1.96,
+      "puntuacion": 1.23,
+      "momentum_pct": 20.4,
+      "ventaja_pct": 1.53,
+      "coste_pct": 2.7,
+      "nuevo": false
+     },
+     {
+      "simbolo": "KO",
+      "tipo": "accion",
+      "peso_pct": 1.87,
+      "puntuacion": 2.66,
+      "momentum_pct": 46.2,
+      "ventaja_pct": 3.47,
+      "coste_pct": 0.79,
+      "nuevo": false
+     },
+     {
+      "simbolo": "ASRNL.AS",
+      "tipo": "accion",
+      "peso_pct": 1.83,
+      "puntuacion": 2.54,
+      "momentum_pct": 45.1,
+      "ventaja_pct": 3.38,
+      "coste_pct": 2.81,
+      "nuevo": false
+     },
+     {
+      "simbolo": "G.MI",
+      "tipo": "accion",
+      "peso_pct": 1.83,
+      "puntuacion": 1.98,
+      "momentum_pct": 35.3,
+      "ventaja_pct": 2.65,
+      "coste_pct": 2.93,
+      "nuevo": false
+     },
+     {
+      "simbolo": "ELE.MC",
+      "tipo": "accion",
+      "peso_pct": 1.83,
+      "puntuacion": 2.89,
+      "momentum_pct": 51.5,
+      "ventaja_pct": 3.86,
+      "coste_pct": 3.01,
+      "nuevo": false
+     },
+     {
+      "simbolo": "MSI",
+      "tipo": "accion",
+      "peso_pct": 1.75,
+      "puntuacion": 2.96,
+      "momentum_pct": 55.2,
+      "ventaja_pct": 4.14,
+      "coste_pct": 0.85,
+      "nuevo": false
+     },
+     {
+      "simbolo": "NN.AS",
+      "tipo": "accion",
+      "peso_pct": 1.71,
+      "puntuacion": 1.7,
+      "momentum_pct": 32.5,
+      "ventaja_pct": 2.44,
+      "coste_pct": 3.05,
+      "nuevo": false
+     },
+     {
+      "simbolo": "ENG.MC",
+      "tipo": "accion",
+      "peso_pct": 1.68,
+      "puntuacion": 2.01,
+      "momentum_pct": 38.8,
+      "ventaja_pct": 2.91,
+      "coste_pct": 3.32,
+      "nuevo": false
+     },
+     {
+      "simbolo": "DGX",
+      "tipo": "accion",
+      "peso_pct": 1.67,
+      "puntuacion": 3.23,
+      "momentum_pct": 62.8,
+      "ventaja_pct": 4.71,
+      "coste_pct": 0.89,
+      "nuevo": false
+     },
+     {
+      "simbolo": "TRV",
+      "tipo": "accion",
+      "peso_pct": 1.6,
+      "puntuacion": 3.12,
+      "momentum_pct": 63.5,
+      "ventaja_pct": 4.76,
+      "coste_pct": 0.9,
+      "nuevo": false
+     },
+     {
+      "simbolo": "WELL",
+      "tipo": "accion",
+      "peso_pct": 1.51,
+      "puntuacion": 1.94,
+      "momentum_pct": 42.0,
+      "ventaja_pct": 3.15,
+      "coste_pct": 0.96,
+      "nuevo": false
+     },
+     {
+      "simbolo": "RWE.DE",
+      "tipo": "accion",
+      "peso_pct": 1.45,
+      "puntuacion": 1.23,
+      "momentum_pct": 27.7,
+      "ventaja_pct": 2.08,
+      "coste_pct": 3.5,
+      "nuevo": false
+     },
+     {
+      "simbolo": "TTE.PA",
+      "tipo": "accion",
+      "peso_pct": 1.45,
+      "puntuacion": 2.25,
+      "momentum_pct": 50.6,
+      "ventaja_pct": 3.8,
+      "coste_pct": 3.91,
+      "nuevo": false
+     },
+     {
+      "simbolo": "CAH",
+      "tipo": "accion",
+      "peso_pct": 1.42,
+      "puntuacion": 1.74,
+      "momentum_pct": 39.7,
+      "ventaja_pct": 2.98,
+      "coste_pct": 1.03,
+      "nuevo": false
+     },
+     {
+      "simbolo": "BBY.L",
+      "tipo": "accion",
+      "peso_pct": 1.37,
+      "puntuacion": 1.53,
+      "momentum_pct": 36.2,
+      "ventaja_pct": 2.72,
+      "coste_pct": 4.3,
+      "nuevo": false
+     },
+     {
+      "simbolo": "EXPD",
+      "tipo": "accion",
+      "peso_pct": 1.36,
+      "puntuacion": 1.67,
+      "momentum_pct": 40.0,
+      "ventaja_pct": 3.0,
+      "coste_pct": 1.06,
+      "nuevo": false
+     },
+     {
+      "simbolo": "DSFIR.AS",
+      "tipo": "accion",
+      "peso_pct": 1.36,
+      "puntuacion": 2.99,
+      "momentum_pct": 71.4,
+      "ventaja_pct": 5.36,
+      "coste_pct": 3.78,
+      "nuevo": false
+     },
+     {
+      "simbolo": "MB.MI",
+      "tipo": "accion",
+      "peso_pct": 1.35,
+      "puntuacion": 2.12,
+      "momentum_pct": 51.1,
+      "ventaja_pct": 3.83,
+      "coste_pct": 3.94,
+      "nuevo": false
+     },
+     {
+      "simbolo": "SHELL.AS",
+      "tipo": "accion",
+      "peso_pct": 1.34,
+      "puntuacion": 2.14,
+      "momentum_pct": 51.9,
+      "ventaja_pct": 3.89,
+      "coste_pct": 3.85,
+      "nuevo": false
+     },
+     {
+      "simbolo": "BNY",
+      "tipo": "accion",
+      "peso_pct": 1.32,
+      "puntuacion": 1.37,
+      "momentum_pct": 33.8,
+      "ventaja_pct": 2.53,
+      "coste_pct": 1.09,
+      "nuevo": false
+     },
+     {
+      "simbolo": "UNI.MC",
+      "tipo": "accion",
+      "peso_pct": 1.31,
+      "puntuacion": 1.03,
+      "momentum_pct": 25.6,
+      "ventaja_pct": 1.92,
+      "coste_pct": 4.23,
+      "nuevo": false
+     },
+     {
+      "simbolo": "SDZ.SW",
+      "tipo": "accion",
+      "peso_pct": 1.31,
+      "puntuacion": 1.77,
+      "momentum_pct": 44.0,
+      "ventaja_pct": 3.3,
+      "coste_pct": 4.01,
+      "nuevo": false
+     },
+     {
+      "simbolo": "JNJ",
+      "tipo": "accion",
+      "peso_pct": 1.27,
+      "puntuacion": 1.46,
+      "momentum_pct": 37.4,
+      "ventaja_pct": 2.8,
+      "coste_pct": 1.13,
+      "nuevo": false
+     },
+     {
+      "simbolo": "HST",
+      "tipo": "accion",
+      "peso_pct": 1.27,
+      "puntuacion": 2.23,
+      "momentum_pct": 57.3,
+      "ventaja_pct": 4.3,
+      "coste_pct": 1.14,
+      "nuevo": false
+     },
+     {
+      "simbolo": "CVX",
+      "tipo": "accion",
+      "peso_pct": 1.26,
+      "puntuacion": 1.8,
+      "momentum_pct": 46.6,
+      "ventaja_pct": 3.49,
+      "coste_pct": 1.15,
+      "nuevo": false
+     },
+     {
+      "simbolo": "MNST",
+      "tipo": "accion",
+      "peso_pct": 1.25,
+      "puntuacion": 0.76,
+      "momentum_pct": 19.7,
+      "ventaja_pct": 1.47,
+      "coste_pct": 1.14,
+      "nuevo": false
+     },
+     {
+      "simbolo": "ENI.MI",
+      "tipo": "accion",
+      "peso_pct": 1.25,
+      "puntuacion": 2.33,
+      "momentum_pct": 60.8,
+      "ventaja_pct": 4.56,
+      "coste_pct": 4.24,
+      "nuevo": false
+     },
+     {
+      "simbolo": "FDX",
+      "tipo": "accion",
+      "peso_pct": 1.24,
+      "puntuacion": 1.56,
+      "momentum_pct": 41.2,
+      "ventaja_pct": 3.09,
+      "coste_pct": 1.21,
+      "nuevo": false
+     },
+     {
+      "simbolo": "CSX",
+      "tipo": "accion",
+      "peso_pct": 1.23,
+      "puntuacion": 2.28,
+      "momentum_pct": 60.4,
+      "ventaja_pct": 4.53,
+      "coste_pct": 1.2,
+      "nuevo": false
+     },
+     {
+      "simbolo": "BMPS.MI",
+      "tipo": "accion",
+      "peso_pct": 1.21,
+      "puntuacion": 1.14,
+      "momentum_pct": 30.6,
+      "ventaja_pct": 2.3,
+      "coste_pct": 4.32,
+      "nuevo": false
+     },
+     {
+      "simbolo": "UNI.MI",
+      "tipo": "accion",
+      "peso_pct": 1.16,
+      "puntuacion": 1.32,
+      "momentum_pct": 37.2,
+      "ventaja_pct": 2.79,
+      "coste_pct": 4.51,
+      "nuevo": false
+     },
+     {
+      "simbolo": "VTRS",
+      "tipo": "accion",
+      "peso_pct": 1.14,
+      "puntuacion": 2.23,
+      "momentum_pct": 63.5,
+      "ventaja_pct": 4.77,
+      "coste_pct": 1.26,
+      "nuevo": false
+     },
+     {
+      "simbolo": "MRK",
+      "tipo": "accion",
+      "peso_pct": 1.12,
+      "puntuacion": 1.53,
+      "momentum_pct": 44.6,
+      "ventaja_pct": 3.34,
+      "coste_pct": 1.29,
+      "nuevo": false
+     },
+     {
+      "simbolo": "ABN.AS",
+      "tipo": "accion",
+      "peso_pct": 1.11,
+      "puntuacion": 1.21,
+      "momentum_pct": 35.7,
+      "ventaja_pct": 2.67,
+      "coste_pct": 4.65,
+      "nuevo": false
+     },
+     {
+      "simbolo": "LLY",
+      "tipo": "accion",
+      "peso_pct": 1.08,
+      "puntuacion": 1.38,
+      "momentum_pct": 41.5,
+      "ventaja_pct": 3.12,
+      "coste_pct": 1.32,
+      "nuevo": false
+     },
+     {
+      "simbolo": "NDSN",
+      "tipo": "accion",
+      "peso_pct": 1.07,
+      "puntuacion": 1.21,
+      "momentum_pct": 36.6,
+      "ventaja_pct": 2.75,
+      "coste_pct": 1.33,
+      "nuevo": false
+     },
+     {
+      "simbolo": "BAYN.DE",
+      "tipo": "accion",
+      "peso_pct": 1.02,
+      "puntuacion": 1.28,
+      "momentum_pct": 40.5,
+      "ventaja_pct": 3.04,
+      "coste_pct": 5.03,
+      "nuevo": false
+     },
+     {
+      "simbolo": "REP.MC",
+      "tipo": "accion",
+      "peso_pct": 0.95,
+      "puntuacion": 2.5,
+      "momentum_pct": 85.5,
+      "ventaja_pct": 6.41,
+      "coste_pct": 5.61,
+      "nuevo": false
+     },
+     {
+      "simbolo": "BEN",
+      "tipo": "accion",
+      "peso_pct": 0.94,
+      "puntuacion": 1.52,
+      "momentum_pct": 52.7,
+      "ventaja_pct": 3.95,
+      "coste_pct": 1.5,
+      "nuevo": false
+     },
+     {
+      "simbolo": "TGT",
+      "tipo": "accion",
+      "peso_pct": 0.93,
+      "puntuacion": 2.3,
+      "momentum_pct": 80.4,
+      "ventaja_pct": 6.03,
+      "coste_pct": 1.51,
+      "nuevo": false
+     },
+     {
+      "simbolo": "PSX",
+      "tipo": "accion",
+      "peso_pct": 0.92,
+      "puntuacion": 2.89,
+      "momentum_pct": 102.4,
+      "ventaja_pct": 7.68,
+      "coste_pct": 1.52,
+      "nuevo": false
+     },
+     {
+      "simbolo": "TRGP",
+      "tipo": "accion",
+      "peso_pct": 0.89,
+      "puntuacion": 2.37,
+      "momentum_pct": 86.7,
+      "ventaja_pct": 6.5,
+      "coste_pct": 1.6,
+      "nuevo": false
+     },
+     {
+      "simbolo": "SPM.MI",
+      "tipo": "accion",
+      "peso_pct": 0.87,
+      "puntuacion": 2.6,
+      "momentum_pct": 97.4,
+      "ventaja_pct": 7.3,
+      "coste_pct": 5.94,
+      "nuevo": false
+     },
+     {
+      "simbolo": "NUE",
+      "tipo": "accion",
+      "peso_pct": 0.85,
+      "puntuacion": 1.71,
+      "momentum_pct": 65.4,
+      "ventaja_pct": 4.9,
+      "coste_pct": 1.65,
+      "nuevo": false
+     },
+     {
+      "simbolo": "IVZ",
+      "tipo": "accion",
+      "peso_pct": 0.82,
+      "puntuacion": 0.37,
+      "momentum_pct": 14.8,
+      "ventaja_pct": 1.11,
+      "coste_pct": 1.74,
+      "nuevo": false
+     },
+     {
+      "simbolo": "BGEO.L",
+      "tipo": "accion",
+      "peso_pct": 0.79,
+      "puntuacion": 0.89,
+      "momentum_pct": 36.5,
+      "ventaja_pct": 2.74,
+      "coste_pct": 7.05,
+      "nuevo": false
+     },
+     {
+      "simbolo": "APA",
+      "tipo": "accion",
+      "peso_pct": 0.79,
+      "puntuacion": 2.57,
+      "momentum_pct": 106.3,
+      "ventaja_pct": 7.98,
+      "coste_pct": 1.7,
+      "nuevo": false
+     },
+     {
+      "simbolo": "SN",
+      "tipo": "accion",
+      "peso_pct": 0.78,
+      "puntuacion": 2.83,
+      "momentum_pct": 118.0,
+      "ventaja_pct": 8.85,
+      "coste_pct": 1.8,
+      "nuevo": false
+     },
+     {
+      "simbolo": "MPC",
+      "tipo": "accion",
+      "peso_pct": 0.76,
+      "puntuacion": 3.16,
+      "momentum_pct": 134.8,
+      "ventaja_pct": 10.11,
+      "coste_pct": 1.85,
+      "nuevo": false
+     },
+     {
+      "simbolo": "VLO",
+      "tipo": "accion",
+      "peso_pct": 0.76,
+      "puntuacion": 2.67,
+      "momentum_pct": 114.8,
+      "ventaja_pct": 8.61,
+      "coste_pct": 1.89,
+      "nuevo": false
+     },
+     {
+      "simbolo": "CNC",
+      "tipo": "accion",
+      "peso_pct": 0.71,
+      "puntuacion": 1.14,
+      "momentum_pct": 51.8,
+      "ventaja_pct": 3.89,
+      "coste_pct": 1.96,
+      "nuevo": false
+     },
+     {
+      "simbolo": "CCC.L",
+      "tipo": "accion",
+      "peso_pct": 0.63,
+      "puntuacion": 0.92,
+      "momentum_pct": 47.2,
+      "ventaja_pct": 3.54,
+      "coste_pct": 8.54,
+      "nuevo": false
+     },
+     {
+      "simbolo": "TXN",
+      "tipo": "accion",
+      "peso_pct": 0.55,
+      "puntuacion": 1.1,
+      "momentum_pct": 65.9,
+      "ventaja_pct": 4.94,
+      "coste_pct": 2.04,
+      "nuevo": false
+     },
+     {
+      "simbolo": "ILMN",
+      "tipo": "accion",
+      "peso_pct": 0.51,
+      "puntuacion": 0.91,
+      "momentum_pct": 57.5,
+      "ventaja_pct": 4.32,
+      "coste_pct": 2.04,
+      "nuevo": false
+     },
+     {
+      "simbolo": "HPE",
+      "tipo": "accion",
+      "peso_pct": 0.4,
+      "puntuacion": 1.52,
+      "momentum_pct": 125.0,
+      "ventaja_pct": 9.38,
+      "coste_pct": 2.03,
+      "nuevo": false
+     },
+     {
+      "simbolo": "MRNA",
+      "tipo": "accion",
+      "peso_pct": 0.38,
+      "puntuacion": 6.8,
+      "momentum_pct": 585.6,
+      "ventaja_pct": 22.5,
+      "coste_pct": 2.08,
+      "nuevo": false
+     }
+    ]
+   },
+   "tope_cripto": {
+    "activo": true,
+    "tope_pct": 4.3,
+    "maximo_pct": 30.0,
+    "factores": {
+     "tendencia": 0.3,
+     "volatilidad": 0.98,
+     "caida": 0.58,
+     "noticias": 0.83
+    }
+   },
+   "objetivo": {
+    "IUSN": 2.06,
+    "APA": 0.79,
+    "BNY": 1.32,
+    "CAH": 1.42,
+    "CNC": 0.71,
+    "CVX": 1.26,
+    "KO": 1.87,
+    "CSX": 1.23,
+    "EVRG": 1.99,
+    "EXPD": 1.36,
+    "FDX": 1.24,
+    "BEN": 0.94,
+    "HPE": 0.4,
+    "HST": 1.27,
+    "ILMN": 0.51,
+    "IVZ": 0.82,
+    "JNJ": 1.27,
+    "LLY": 1.08,
+    "MPC": 0.76,
+    "MRK": 1.12,
+    "MRNA": 0.38,
+    "MNST": 1.25,
+    "MSI": 1.75,
+    "NDSN": 1.07,
+    "NUE": 0.85,
+    "PSX": 0.92,
+    "PTC": 4.78,
+    "DGX": 1.67,
+    "SN": 0.78,
+    "TRGP": 0.89,
+    "TGT": 0.93,
+    "TXN": 0.55,
+    "TRV": 1.6,
+    "VLO": 0.76,
+    "VTRS": 1.14,
+    "WELL": 1.51,
+    "BAYN.DE": 1.02,
+    "RWE.DE": 1.45,
+    "TTE.PA": 1.45,
+    "ELE.MC": 1.83,
+    "ENG.MC": 1.68,
+    "IBE.MC": 2.21,
+    "REP.MC": 0.95,
+    "UNI.MC": 1.31,
+    "BBY.L": 1.37,
+    "CCC.L": 0.63,
+    "CRDA.L": 1.96,
+    "DCC.L": 6.51,
+    "EZJ.L": 5.5,
+    "ITRK.L": 6.51,
+    "BGEO.L": 0.79,
+    "SGRO.L": 2.27,
+    "SDZ.SW": 1.31,
+    "SLHN.SW": 1.96,
+    "ABN.AS": 1.11,
+    "ASRNL.AS": 1.83,
+    "DSFIR.AS": 1.36,
+    "NN.AS": 1.71,
+    "SHELL.AS": 1.34,
+    "BMPS.MI": 1.21,
+    "ENI.MI": 1.25,
+    "G.MI": 1.83,
+    "MB.MI": 1.35,
+    "SPM.MI": 0.87,
+    "UNI.MI": 1.16
+   },
+   "rebalanceo": [
+    {
+     "simbolo": "ABN.AS",
+     "objetivo_pct": 1.11,
+     "actual_pct": 1.14,
+     "desviacion_pct": 0.03,
+     "mover": false
+    },
+    {
+     "simbolo": "APA",
+     "objetivo_pct": 0.79,
+     "actual_pct": 0.83,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "ASRNL.AS",
+     "objetivo_pct": 1.83,
+     "actual_pct": 1.87,
+     "desviacion_pct": 0.03,
+     "mover": false
+    },
+    {
+     "simbolo": "BAYN.DE",
+     "objetivo_pct": 1.02,
+     "actual_pct": 0.96,
+     "desviacion_pct": -0.07,
+     "mover": false
+    },
+    {
+     "simbolo": "BBY.L",
+     "objetivo_pct": 1.37,
+     "actual_pct": 1.38,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "BEN",
+     "objetivo_pct": 0.94,
+     "actual_pct": 0.95,
+     "desviacion_pct": 0.02,
+     "mover": false
+    },
+    {
+     "simbolo": "BGEO.L",
+     "objetivo_pct": 0.79,
+     "actual_pct": 0.81,
+     "desviacion_pct": 0.02,
+     "mover": false
+    },
+    {
+     "simbolo": "BMPS.MI",
+     "objetivo_pct": 1.21,
+     "actual_pct": 1.23,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "BNY",
+     "objetivo_pct": 1.32,
+     "actual_pct": 1.35,
+     "desviacion_pct": 0.03,
+     "mover": false
+    },
+    {
+     "simbolo": "CAH",
+     "objetivo_pct": 1.42,
+     "actual_pct": 1.41,
+     "desviacion_pct": -0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "CCC.L",
+     "objetivo_pct": 0.63,
+     "actual_pct": 0.68,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "CNC",
+     "objetivo_pct": 0.71,
+     "actual_pct": 0.75,
+     "desviacion_pct": 0.04,
+     "mover": false
+    },
+    {
+     "simbolo": "CRDA.L",
+     "objetivo_pct": 1.96,
+     "actual_pct": 2.02,
+     "desviacion_pct": 0.06,
+     "mover": false
+    },
+    {
+     "simbolo": "CSX",
+     "objetivo_pct": 1.23,
+     "actual_pct": 1.29,
+     "desviacion_pct": 0.06,
+     "mover": false
+    },
+    {
+     "simbolo": "CVX",
+     "objetivo_pct": 1.26,
+     "actual_pct": 1.36,
+     "desviacion_pct": 0.1,
+     "mover": false
+    },
+    {
+     "simbolo": "DCC.L",
+     "objetivo_pct": 6.51,
+     "actual_pct": 6.86,
+     "desviacion_pct": 0.35,
+     "mover": false
+    },
+    {
+     "simbolo": "DGX",
+     "objetivo_pct": 1.67,
+     "actual_pct": 1.69,
+     "desviacion_pct": 0.02,
+     "mover": false
+    },
+    {
+     "simbolo": "DSFIR.AS",
+     "objetivo_pct": 1.36,
+     "actual_pct": 1.41,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "ELE.MC",
+     "objetivo_pct": 1.83,
+     "actual_pct": 1.92,
+     "desviacion_pct": 0.09,
+     "mover": false
+    },
+    {
+     "simbolo": "ENG.MC",
+     "objetivo_pct": 1.68,
+     "actual_pct": 1.65,
+     "desviacion_pct": -0.04,
+     "mover": false
+    },
+    {
+     "simbolo": "ENI.MI",
+     "objetivo_pct": 1.25,
+     "actual_pct": 1.32,
+     "desviacion_pct": 0.07,
+     "mover": false
+    },
+    {
+     "simbolo": "EVRG",
+     "objetivo_pct": 1.99,
+     "actual_pct": 2.08,
+     "desviacion_pct": 0.09,
+     "mover": false
+    },
+    {
+     "simbolo": "EXPD",
+     "objetivo_pct": 1.36,
+     "actual_pct": 1.38,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "EZJ.L",
+     "objetivo_pct": 5.5,
+     "actual_pct": 5.5,
+     "desviacion_pct": 0.0,
+     "mover": false
+    },
+    {
+     "simbolo": "FDX",
+     "objetivo_pct": 1.24,
+     "actual_pct": 1.29,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "G.MI",
+     "objetivo_pct": 1.83,
+     "actual_pct": 1.77,
+     "desviacion_pct": -0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "HPE",
+     "objetivo_pct": 0.4,
+     "actual_pct": 0.02,
+     "desviacion_pct": -0.38,
+     "mover": false
+    },
+    {
+     "simbolo": "HST",
+     "objetivo_pct": 1.27,
+     "actual_pct": 1.33,
+     "desviacion_pct": 0.07,
+     "mover": false
+    },
+    {
+     "simbolo": "IBE.MC",
+     "objetivo_pct": 2.21,
+     "actual_pct": 2.34,
+     "desviacion_pct": 0.12,
+     "mover": false
+    },
+    {
+     "simbolo": "ILMN",
+     "objetivo_pct": 0.51,
+     "actual_pct": 0.29,
+     "desviacion_pct": -0.22,
+     "mover": false
+    },
+    {
+     "simbolo": "ITRK.L",
+     "objetivo_pct": 6.51,
+     "actual_pct": 6.86,
+     "desviacion_pct": 0.35,
+     "mover": false
+    },
+    {
+     "simbolo": "IUSN",
+     "objetivo_pct": 2.06,
+     "actual_pct": 2.16,
+     "desviacion_pct": 0.1,
+     "mover": false
+    },
+    {
+     "simbolo": "IVZ",
+     "objetivo_pct": 0.82,
+     "actual_pct": 0.84,
+     "desviacion_pct": 0.02,
+     "mover": false
+    },
+    {
+     "simbolo": "JNJ",
+     "objetivo_pct": 1.27,
+     "actual_pct": 1.32,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "KO",
+     "objetivo_pct": 1.87,
+     "actual_pct": 1.96,
+     "desviacion_pct": 0.08,
+     "mover": false
+    },
+    {
+     "simbolo": "LLY",
+     "objetivo_pct": 1.08,
+     "actual_pct": 1.13,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "MB.MI",
+     "objetivo_pct": 1.35,
+     "actual_pct": 1.22,
+     "desviacion_pct": -0.13,
+     "mover": false
+    },
+    {
+     "simbolo": "MNST",
+     "objetivo_pct": 1.25,
+     "actual_pct": 1.26,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "MPC",
+     "objetivo_pct": 0.76,
+     "actual_pct": 0.82,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "MRK",
+     "objetivo_pct": 1.12,
+     "actual_pct": 1.14,
+     "desviacion_pct": 0.02,
+     "mover": false
+    },
+    {
+     "simbolo": "MRNA",
+     "objetivo_pct": 0.38,
+     "actual_pct": 0.0,
+     "desviacion_pct": -0.38,
+     "mover": true
+    },
+    {
+     "simbolo": "MSI",
+     "objetivo_pct": 1.75,
+     "actual_pct": 1.81,
+     "desviacion_pct": 0.07,
+     "mover": false
+    },
+    {
+     "simbolo": "NDSN",
+     "objetivo_pct": 1.07,
+     "actual_pct": 1.11,
+     "desviacion_pct": 0.03,
+     "mover": false
+    },
+    {
+     "simbolo": "NN.AS",
+     "objetivo_pct": 1.71,
+     "actual_pct": 1.71,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "NUE",
+     "objetivo_pct": 0.85,
+     "actual_pct": 0.9,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "PSX",
+     "objetivo_pct": 0.92,
+     "actual_pct": 1.0,
+     "desviacion_pct": 0.08,
+     "mover": false
+    },
+    {
+     "simbolo": "PTC",
+     "objetivo_pct": 4.78,
+     "actual_pct": 0.0,
+     "desviacion_pct": -4.78,
+     "mover": true
+    },
+    {
+     "simbolo": "REP.MC",
+     "objetivo_pct": 0.95,
+     "actual_pct": 0.99,
+     "desviacion_pct": 0.04,
+     "mover": false
+    },
+    {
+     "simbolo": "RWE.DE",
+     "objetivo_pct": 1.45,
+     "actual_pct": 1.52,
+     "desviacion_pct": 0.07,
+     "mover": false
+    },
+    {
+     "simbolo": "SDZ.SW",
+     "objetivo_pct": 1.31,
+     "actual_pct": 1.29,
+     "desviacion_pct": -0.02,
+     "mover": false
+    },
+    {
+     "simbolo": "SGRO.L",
+     "objetivo_pct": 2.27,
+     "actual_pct": 2.34,
+     "desviacion_pct": 0.07,
+     "mover": false
+    },
+    {
+     "simbolo": "SHELL.AS",
+     "objetivo_pct": 1.34,
+     "actual_pct": 1.42,
+     "desviacion_pct": 0.08,
+     "mover": false
+    },
+    {
+     "simbolo": "SLHN.SW",
+     "objetivo_pct": 1.96,
+     "actual_pct": 1.94,
+     "desviacion_pct": -0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "SN",
+     "objetivo_pct": 0.78,
+     "actual_pct": 0.86,
+     "desviacion_pct": 0.08,
+     "mover": false
+    },
+    {
+     "simbolo": "SPM.MI",
+     "objetivo_pct": 0.87,
+     "actual_pct": 0.92,
+     "desviacion_pct": 0.06,
+     "mover": false
+    },
+    {
+     "simbolo": "TGT",
+     "objetivo_pct": 0.93,
+     "actual_pct": 0.97,
+     "desviacion_pct": 0.04,
+     "mover": false
+    },
+    {
+     "simbolo": "TRGP",
+     "objetivo_pct": 0.89,
+     "actual_pct": 0.92,
+     "desviacion_pct": 0.04,
+     "mover": false
+    },
+    {
+     "simbolo": "TRV",
+     "objetivo_pct": 1.6,
+     "actual_pct": 1.65,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "TTE.PA",
+     "objetivo_pct": 1.45,
+     "actual_pct": 1.45,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "TXN",
+     "objetivo_pct": 0.55,
+     "actual_pct": 0.56,
+     "desviacion_pct": 0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "UNI.MC",
+     "objetivo_pct": 1.31,
+     "actual_pct": 1.29,
+     "desviacion_pct": -0.03,
+     "mover": false
+    },
+    {
+     "simbolo": "UNI.MI",
+     "objetivo_pct": 1.16,
+     "actual_pct": 1.24,
+     "desviacion_pct": 0.09,
+     "mover": false
+    },
+    {
+     "simbolo": "VLO",
+     "objetivo_pct": 0.76,
+     "actual_pct": 0.81,
+     "desviacion_pct": 0.05,
+     "mover": false
+    },
+    {
+     "simbolo": "VTRS",
+     "objetivo_pct": 1.14,
+     "actual_pct": 1.13,
+     "desviacion_pct": -0.01,
+     "mover": false
+    },
+    {
+     "simbolo": "WELL",
+     "objetivo_pct": 1.51,
+     "actual_pct": 1.55,
+     "desviacion_pct": 0.04,
+     "mover": false
+    }
+   ],
+   "protecciones": []
+  },
   {
    "fecha": "2026-12-30",
    "estrategia": "multiactivo",
@@ -20690,7 +22270,7 @@
   ]
  },
  "informativo": {
-  "actualizado": "2026-12-30T17:17:48",
+  "actualizado": "2026-12-31T17:17:49",
   "copycat": [
    {
     "inversor": "Berkshire Hathaway (Buffett)",
@@ -20906,15 +22486,9 @@
   ],
   "noticias": [
    {
-    "titulo": "Interior de la Bolsa de Madrid",
-    "enlace": "https://www.expansion.com/mercados/2026/12/30/6b34aa18afc7cf7033e4cb2f.html",
-    "fecha": "2026-12-30T07:54:51+01:00",
-    "fuente": "www.expansion.com"
-   },
-   {
-    "titulo": "Una Bolsa casi plana suma un 0,07 % y supera los 15.550 puntos en su octava sesión al alza",
-    "enlace": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/30/ibex-abre-puerta-novena-subida-seguida.html",
-    "fecha": "2026-12-30T07:49:06+01:00",
+    "titulo": "Fed Chair Warsh Holds News Conference Following FOMC Rate Decision",
+    "enlace": "https://www.expansion.com/mercados/2026/12/30/fed-preve-nuevas-subidas-tipos-futuro-actas-ultima-reunion.html",
+    "fecha": "2026-12-30T22:05:26+01:00",
     "fuente": "www.expansion.com"
    },
    {
@@ -20933,36 +22507,6 @@
     "titulo": "¿Cómo invertir cuando las Bolsas caen?",
     "enlace": "https://www.expansion.com/economia/financial-times/2026/12/23/ganadores-perdedores-mercado-bursatil-2026.html",
     "fecha": "2026-12-23T10:20:11+01:00",
-    "fuente": "www.expansion.com"
-   },
-   {
-    "titulo": "ASML, Infineon o STMiecroelectronics son algunos de los referentes del sector en la Bolsa europea.",
-    "enlace": "https://www.expansion.com/mercados/2026/12/23/regulacion-eeuu-amenaza-bolsa-chips-europeos.html",
-    "fecha": "2026-12-23T02:08:43+01:00",
-    "fuente": "www.expansion.com"
-   },
-   {
-    "titulo": "Bolsa de Nueva York.",
-    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html",
-    "fecha": "2026-12-22T19:31:31+01:00",
-    "fuente": "www.expansion.com"
-   },
-   {
-    "titulo": "Pantalla de las cotizaciones de las Bolsas.",
-    "enlace": "https://www.expansion.com/empresas/2026/12/22/private-equity-europa-excluye-empresas-bolsa-valor-mayor-incorpora.html",
-    "fecha": "2026-12-22T12:28:37+01:00",
-    "fuente": "www.expansion.com"
-   },
-   {
-    "titulo": "Federal Reserve announces interest rate decision",
-    "enlace": "https://www.expansion.com/mercados/2026/12/22/adios-rally-navidad-datos-cuestionan.html",
-    "fecha": "2026-12-22T00:38:30+01:00",
-    "fuente": "www.expansion.com"
-   },
-   {
-    "titulo": "Traders en la apertura de la sesión en el parqué de la Bolsa de Nueva York, EEUU.",
-    "enlace": "https://www.expansion.com/mercados/2026/12/22/operativa-bursatil-20-dias-arrasa-grandes-indices.html",
-    "fecha": "2026-12-22T00:16:41+01:00",
     "fuente": "www.expansion.com"
    }
   ]
@@ -25467,10 +27011,30 @@
  },
  "sentimiento_cripto": {
   "titulares": 45,
-  "negativos": 9,
-  "positivos": 3,
-  "factor": 0.8,
+  "negativos": 10,
+  "positivos": 5,
+  "factor": 0.83,
   "marcados": [
+   {
+    "titulo": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+    "tono": "negativo"
+   },
+   {
+    "titulo": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "tono": "positivo"
+   },
+   {
+    "titulo": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "tono": "negativo"
+   },
+   {
+    "titulo": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "tono": "negativo"
+   },
+   {
+    "titulo": "Bittensor co-founder pledges to repay users after $39M hack",
+    "tono": "negativo"
+   },
    {
     "titulo": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
     "tono": "mixto"
@@ -25488,59 +27052,43 @@
     "tono": "negativo"
    },
    {
-    "titulo": "Solana lender Save to shut down after exploit, citing AI security risks",
-    "tono": "negativo"
-   },
-   {
-    "titulo": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-    "tono": "negativo"
-   },
-   {
-    "titulo": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-    "tono": "negativo"
-   },
-   {
-    "titulo": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-    "tono": "negativo"
-   },
-   {
-    "titulo": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-    "tono": "negativo"
-   },
-   {
-    "titulo": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "titulo": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
     "tono": "positivo"
    },
    {
-    "titulo": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "titulo": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "tono": "positivo"
+   },
+   {
+    "titulo": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
     "tono": "positivo"
    }
   ],
-  "actualizado": "2026-12-30T17:17:30"
+  "actualizado": "2026-12-31T17:17:32"
  },
- "ultimo_ciclo": "2026-12-30T17:17:48 (ok)",
+ "ultimo_ciclo": "2026-12-31T17:17:49 (ok)",
  "intradia": {
   "activo": false
  },
  "cartera": {
-  "fecha": "2026-12-30T17:17:39",
-  "efectivo": 149.34,
-  "valor": 5000.0,
+  "fecha": "2026-12-31T17:17:41",
+  "efectivo": 149.37,
+  "valor": 4987.04,
   "posiciones": [
-   {
-    "simbolo": "DCC.L",
-    "nombre": "DCC Energy",
-    "tipo": "accion",
-    "cantidad": 4.3971,
-    "valor": 342.12,
-    "intradia": 0.0
-   },
    {
     "simbolo": "ITRK.L",
     "nombre": "Intertek",
     "tipo": "accion",
     "cantidad": 4.805,
-    "valor": 341.6,
+    "valor": 342.34,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "DCC.L",
+    "nombre": "DCC Energy",
+    "tipo": "accion",
+    "cantidad": 4.3971,
+    "valor": 342.07,
     "intradia": 0.0
    },
    {
@@ -25548,7 +27096,7 @@
     "nombre": "EasyJet",
     "tipo": "accion",
     "cantidad": 32.849,
-    "valor": 273.96,
+    "valor": 274.3,
     "intradia": 0.0
    },
    {
@@ -25556,7 +27104,7 @@
     "nombre": "Segro",
     "tipo": "accion",
     "cantidad": 10.0967,
-    "valor": 117.44,
+    "valor": 116.68,
     "intradia": 0.0
    },
    {
@@ -25564,7 +27112,7 @@
     "nombre": "Iberdrola",
     "tipo": "accion",
     "cantidad": 4.9072,
-    "valor": 117.13,
+    "valor": 116.55,
     "intradia": 0.0
    },
    {
@@ -25580,7 +27128,7 @@
     "nombre": "Evergy",
     "tipo": "accion",
     "cantidad": 1.327,
-    "valor": 104.75,
+    "valor": 103.78,
     "intradia": 0.0
    },
    {
@@ -25588,7 +27136,7 @@
     "nombre": "Croda International",
     "tipo": "accion",
     "cantidad": 2.0515,
-    "valor": 101.33,
+    "valor": 100.84,
     "intradia": 0.0
    },
    {
@@ -25596,7 +27144,7 @@
     "nombre": "Coca-Cola Company (The)",
     "tipo": "accion",
     "cantidad": 1.103,
-    "valor": 98.16,
+    "valor": 97.52,
     "intradia": 0.0
    },
    {
@@ -25604,7 +27152,7 @@
     "nombre": "Swiss Life Holding AG",
     "tipo": "accion",
     "cantidad": 0.09,
-    "valor": 97.78,
+    "valor": 97.0,
     "intradia": 0.0
    },
    {
@@ -25612,7 +27160,7 @@
     "nombre": "Endesa",
     "tipo": "accion",
     "cantidad": 2.1747,
-    "valor": 96.34,
+    "valor": 95.82,
     "intradia": 0.0
    },
    {
@@ -25620,7 +27168,7 @@
     "nombre": "ASR Nederland",
     "tipo": "accion",
     "cantidad": 1.1216,
-    "valor": 93.45,
+    "valor": 93.03,
     "intradia": 0.0
    },
    {
@@ -25628,7 +27176,7 @@
     "nombre": "Motorola Solutions",
     "tipo": "accion",
     "cantidad": 0.1683,
-    "valor": 90.85,
+    "valor": 90.46,
     "intradia": 0.0
    },
    {
@@ -25636,7 +27184,7 @@
     "nombre": "Generali",
     "tipo": "accion",
     "cantidad": 1.9175,
-    "valor": 88.53,
+    "valor": 88.45,
     "intradia": 0.0
    },
    {
@@ -25644,7 +27192,7 @@
     "nombre": "NN Group",
     "tipo": "accion",
     "cantidad": 1.0031,
-    "valor": 85.7,
+    "valor": 85.44,
     "intradia": 0.0
    },
    {
@@ -25652,15 +27200,7 @@
     "nombre": "Quest Diagnostics",
     "tipo": "accion",
     "cantidad": 0.3269,
-    "valor": 84.22,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "ENG.MC",
-    "nombre": "Enagás",
-    "tipo": "accion",
-    "cantidad": 4.6706,
-    "valor": 82.81,
+    "valor": 84.25,
     "intradia": 0.0
    },
    {
@@ -25668,7 +27208,15 @@
     "nombre": "Travelers Companies (The)",
     "tipo": "accion",
     "cantidad": 0.2271,
-    "valor": 82.64,
+    "valor": 82.3,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "ENG.MC",
+    "nombre": "Enagás",
+    "tipo": "accion",
+    "cantidad": 4.6706,
+    "valor": 82.2,
     "intradia": 0.0
    },
    {
@@ -25676,7 +27224,7 @@
     "nombre": "Welltower",
     "tipo": "accion",
     "cantidad": 0.3149,
-    "valor": 78.12,
+    "valor": 77.15,
     "intradia": 0.0
    },
    {
@@ -25692,23 +27240,7 @@
     "nombre": "TotalEnergies",
     "tipo": "accion",
     "cantidad": 0.8992,
-    "valor": 72.64,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "CAH",
-    "nombre": "Cardinal Health",
-    "tipo": "accion",
-    "cantidad": 0.2657,
-    "valor": 70.81,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "DSFIR.AS",
-    "nombre": "DSM Firmenich AG",
-    "tipo": "accion",
-    "cantidad": 0.5879,
-    "valor": 70.34,
+    "valor": 72.34,
     "intradia": 0.0
    },
    {
@@ -25716,7 +27248,23 @@
     "nombre": "Shell plc",
     "tipo": "accion",
     "cantidad": 1.5043,
-    "valor": 70.31,
+    "valor": 70.79,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "DSFIR.AS",
+    "nombre": "DSM Firmenich AG",
+    "tipo": "accion",
+    "cantidad": 0.5879,
+    "valor": 70.4,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "CAH",
+    "nombre": "Cardinal Health",
+    "tipo": "accion",
+    "cantidad": 0.2657,
+    "valor": 70.38,
     "intradia": 0.0
    },
    {
@@ -25724,7 +27272,7 @@
     "nombre": "Balfour Beatty",
     "tipo": "accion",
     "cantidad": 5.9111,
-    "valor": 68.99,
+    "valor": 69.07,
     "intradia": 0.0
    },
    {
@@ -25732,23 +27280,7 @@
     "nombre": "Expeditors International",
     "tipo": "accion",
     "cantidad": 0.3557,
-    "valor": 68.33,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "HST",
-    "nombre": "Host Hotels & Resorts",
-    "tipo": "accion",
-    "cantidad": 2.9855,
-    "valor": 68.26,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "BNY",
-    "nombre": "BNY Mellon",
-    "tipo": "accion",
-    "cantidad": 0.5124,
-    "valor": 67.88,
+    "valor": 68.61,
     "intradia": 0.0
    },
    {
@@ -25756,15 +27288,23 @@
     "nombre": "Chevron Corporation",
     "tipo": "accion",
     "cantidad": 0.3343,
-    "valor": 67.35,
+    "valor": 67.73,
     "intradia": 0.0
    },
    {
-    "simbolo": "JNJ",
-    "nombre": "Johnson & Johnson",
+    "simbolo": "BNY",
+    "nombre": "BNY Mellon",
     "tipo": "accion",
-    "cantidad": 0.2711,
-    "valor": 66.04,
+    "cantidad": 0.5124,
+    "valor": 67.46,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "HST",
+    "nombre": "Host Hotels & Resorts",
+    "tipo": "accion",
+    "cantidad": 2.9855,
+    "valor": 66.58,
     "intradia": 0.0
    },
    {
@@ -25772,7 +27312,15 @@
     "nombre": "Eni",
     "tipo": "accion",
     "cantidad": 2.6317,
-    "valor": 65.87,
+    "valor": 66.06,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "JNJ",
+    "nombre": "Johnson & Johnson",
+    "tipo": "accion",
+    "cantidad": 0.2711,
+    "valor": 65.82,
     "intradia": 0.0
    },
    {
@@ -25780,15 +27328,7 @@
     "nombre": "CSX Corporation",
     "tipo": "accion",
     "cantidad": 1.3802,
-    "valor": 64.91,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "FDX",
-    "nombre": "FedEx",
-    "tipo": "accion",
-    "cantidad": 0.2191,
-    "valor": 64.72,
+    "valor": 64.42,
     "intradia": 0.0
    },
    {
@@ -25796,7 +27336,15 @@
     "nombre": "Sandoz",
     "tipo": "accion",
     "cantidad": 0.7115,
-    "valor": 64.55,
+    "valor": 64.34,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "FDX",
+    "nombre": "FedEx",
+    "tipo": "accion",
+    "cantidad": 0.2191,
+    "valor": 64.21,
     "intradia": 0.0
    },
    {
@@ -25804,7 +27352,7 @@
     "nombre": "Unicaja",
     "tipo": "accion",
     "cantidad": 20.5237,
-    "valor": 64.2,
+    "valor": 64.12,
     "intradia": 0.0
    },
    {
@@ -25812,7 +27360,7 @@
     "nombre": "Monster Beverage",
     "tipo": "accion",
     "cantidad": 1.5217,
-    "valor": 63.19,
+    "valor": 63.02,
     "intradia": 0.0
    },
    {
@@ -25828,7 +27376,7 @@
     "nombre": "Banca Monte dei Paschi di Siena",
     "tipo": "accion",
     "cantidad": 5.5038,
-    "valor": 61.37,
+    "valor": 61.18,
     "intradia": 0.0
    },
    {
@@ -25844,15 +27392,7 @@
     "nombre": "Merck & Co.",
     "tipo": "accion",
     "cantidad": 0.4405,
-    "valor": 57.24,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "LLY",
-    "nombre": "Lilly (Eli)",
-    "tipo": "accion",
-    "cantidad": 0.045,
-    "valor": 57.05,
+    "valor": 56.94,
     "intradia": 0.0
    },
    {
@@ -25860,7 +27400,7 @@
     "nombre": "ABN AMRO",
     "tipo": "accion",
     "cantidad": 1.4634,
-    "valor": 56.94,
+    "valor": 56.93,
     "intradia": 0.0
    },
    {
@@ -25868,7 +27408,15 @@
     "nombre": "Viatris",
     "tipo": "accion",
     "cantidad": 3.1404,
-    "valor": 56.62,
+    "valor": 56.51,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "LLY",
+    "nombre": "Lilly (Eli)",
+    "tipo": "accion",
+    "cantidad": 0.045,
+    "valor": 56.38,
     "intradia": 0.0
    },
    {
@@ -25876,7 +27424,7 @@
     "nombre": "Nordson Corporation",
     "tipo": "accion",
     "cantidad": 0.1828,
-    "valor": 55.54,
+    "valor": 55.19,
     "intradia": 0.0
    },
    {
@@ -25884,15 +27432,7 @@
     "nombre": "Phillips 66",
     "tipo": "accion",
     "cantidad": 0.2022,
-    "valor": 49.35,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "TGT",
-    "nombre": "Target Corporation",
-    "tipo": "accion",
-    "cantidad": 0.3277,
-    "valor": 49.28,
+    "valor": 49.89,
     "intradia": 0.0
    },
    {
@@ -25900,15 +27440,15 @@
     "nombre": "Repsol",
     "tipo": "accion",
     "cantidad": 1.6841,
-    "valor": 48.62,
+    "valor": 49.6,
     "intradia": 0.0
    },
    {
-    "simbolo": "BEN",
-    "nombre": "Franklin Resources",
+    "simbolo": "TGT",
+    "nombre": "Target Corporation",
     "tipo": "accion",
-    "cantidad": 1.6547,
-    "valor": 48.17,
+    "cantidad": 0.3277,
+    "valor": 48.51,
     "intradia": 0.0
    },
    {
@@ -25920,11 +27460,19 @@
     "intradia": 0.0
    },
    {
+    "simbolo": "BEN",
+    "nombre": "Franklin Resources",
+    "tipo": "accion",
+    "cantidad": 1.6547,
+    "valor": 47.59,
+    "intradia": 0.0
+   },
+   {
     "simbolo": "TRGP",
     "nombre": "Targa Resources",
     "tipo": "accion",
     "cantidad": 0.1556,
-    "valor": 46.69,
+    "valor": 46.12,
     "intradia": 0.0
    },
    {
@@ -25932,7 +27480,7 @@
     "nombre": "Saipem",
     "tipo": "accion",
     "cantidad": 8.2741,
-    "valor": 46.09,
+    "valor": 46.05,
     "intradia": 0.0
    },
    {
@@ -25940,7 +27488,7 @@
     "nombre": "Nucor",
     "tipo": "accion",
     "cantidad": 0.1718,
-    "valor": 45.42,
+    "valor": 44.66,
     "intradia": 0.0
    },
    {
@@ -25948,7 +27496,7 @@
     "nombre": "SharkNinja",
     "tipo": "accion",
     "cantidad": 0.1893,
-    "valor": 43.65,
+    "valor": 42.76,
     "intradia": 0.0
    },
    {
@@ -25956,7 +27504,7 @@
     "nombre": "Invesco",
     "tipo": "accion",
     "cantidad": 1.6156,
-    "valor": 42.29,
+    "valor": 41.91,
     "intradia": 0.0
    },
    {
@@ -25964,15 +27512,7 @@
     "nombre": "APA Corporation",
     "tipo": "accion",
     "cantidad": 1.0213,
-    "valor": 41.46,
-    "intradia": 0.0
-   },
-   {
-    "simbolo": "BGEO.L",
-    "nombre": "Lion Finance Group",
-    "tipo": "accion",
-    "cantidad": 0.2427,
-    "valor": 40.59,
+    "valor": 41.42,
     "intradia": 0.0
    },
    {
@@ -25980,7 +27520,7 @@
     "nombre": "Marathon Petroleum",
     "tipo": "accion",
     "cantidad": 0.1131,
-    "valor": 39.82,
+    "valor": 40.67,
     "intradia": 0.0
    },
    {
@@ -25988,7 +27528,15 @@
     "nombre": "Valero Energy",
     "tipo": "accion",
     "cantidad": 0.1131,
-    "valor": 39.44,
+    "valor": 40.45,
+    "intradia": 0.0
+   },
+   {
+    "simbolo": "BGEO.L",
+    "nombre": "Lion Finance Group",
+    "tipo": "accion",
+    "cantidad": 0.2427,
+    "valor": 40.39,
     "intradia": 0.0
    },
    {
@@ -25996,7 +27544,7 @@
     "nombre": "Centene Corporation",
     "tipo": "accion",
     "cantidad": 0.6132,
-    "valor": 37.32,
+    "valor": 37.35,
     "intradia": 0.0
    },
    {
@@ -26004,7 +27552,7 @@
     "nombre": "Computacenter",
     "tipo": "accion",
     "cantidad": 0.5387,
-    "valor": 34.13,
+    "valor": 34.01,
     "intradia": 0.0
    },
    {
@@ -26012,7 +27560,7 @@
     "nombre": "Texas Instruments",
     "tipo": "accion",
     "cantidad": 0.104,
-    "valor": 28.34,
+    "valor": 27.91,
     "intradia": 0.0
    },
    {
@@ -26020,7 +27568,7 @@
     "nombre": "Illumina, Inc.",
     "tipo": "accion",
     "cantidad": 0.0663,
-    "valor": 14.58,
+    "valor": 14.46,
     "intradia": 0.0
    },
    {
@@ -26028,7 +27576,7 @@
     "nombre": "Hewlett Packard Enterprise",
     "tipo": "accion",
     "cantidad": 0.0204,
-    "valor": 0.96,
+    "valor": 0.94,
     "intradia": 0.0
    }
   ]
@@ -26038,165 +27586,167 @@
   "importe": 5000.0
  },
  "tipos": {
-  "UNI.MC": "accion",
-  "UNI.MI": "accion",
-  "DB1.DE": "accion",
-  "PSX": "accion",
-  "CRDA.L": "accion",
-  "ENG.MC": "accion",
-  "CAH": "accion",
-  "ABN.AS": "accion",
-  "ILMN": "accion",
-  "MSI": "accion",
-  "VTRS": "accion",
-  "MPC": "accion",
-  "MB.MI": "accion",
-  "APA": "accion",
-  "EXPD": "accion",
-  "JNJ": "accion",
-  "ENI.MI": "accion",
-  "AAPL": "accion",
-  "ELE.MC": "accion",
-  "SHELL.AS": "accion",
-  "IVZ": "accion",
-  "MNST": "accion",
-  "IBE.MC": "accion",
-  "MRNA": "accion",
-  "TRV": "accion",
-  "BGEO.L": "accion",
-  "AIZ": "accion",
-  "DELL": "accion",
-  "MRK": "accion",
-  "FDX": "accion",
-  "ITRK.L": "accion",
-  "BEN": "accion",
-  "SLHN.SW": "accion",
-  "DSFIR.AS": "accion",
-  "BNZL.L": "accion",
-  "GWW": "accion",
-  "CVX": "accion",
-  "SPM.MI": "accion",
-  "TRGP": "accion",
-  "ASRNL.AS": "accion",
   "CCEP.L": "accion",
-  "SN": "accion",
+  "ENG.MC": "accion",
+  "CNC": "accion",
+  "UNI.MC": "accion",
+  "PTC": "accion",
+  "ENX.PA": "accion",
+  "SLHN.SW": "accion",
+  "MNST": "accion",
+  "REP.MC": "accion",
+  "HSX.L": "accion",
+  "MSI": "accion",
+  "NDSN": "accion",
+  "ENI.MI": "accion",
+  "NUE": "accion",
   "HPE": "accion",
-  "HST": "accion",
-  "CSX": "accion",
-  "BNY": "accion",
-  "BMPS.MI": "accion",
+  "BNZL.L": "accion",
+  "SHELL.AS": "accion",
+  "ASRNL.AS": "accion",
+  "TRV": "accion",
+  "CRDA.L": "accion",
   "TXN": "accion",
-  "AMGN": "accion",
-  "IUSN": "etf",
-  "TTE.PA": "accion",
-  "UU.L": "accion",
-  "BBY.L": "accion",
-  "WELL": "accion",
-  "EZJ.L": "accion",
+  "BEN": "accion",
+  "APA": "accion",
+  "MPC": "accion",
+  "UNI.MI": "accion",
   "AI.PA": "accion",
   "BAYN.DE": "accion",
-  "EVRG": "accion",
-  "SGRO.L": "accion",
-  "REP.MC": "accion",
-  "TGT": "accion",
-  "VRSN": "accion",
-  "DCC.L": "accion",
-  "IMCD.AS": "accion",
-  "NDSN": "accion",
-  "RWE.DE": "accion",
-  "ABBV": "accion",
-  "G.MI": "accion",
-  "CNC": "accion",
-  "KO": "accion",
-  "LLY": "accion",
-  "CCC.L": "accion",
-  "NUE": "accion",
-  "SDZ.SW": "accion",
-  "DGX": "accion",
-  "NN.AS": "accion",
-  "LH": "accion",
   "VLO": "accion",
-  "HSX.L": "accion"
+  "HST": "accion",
+  "ABN.AS": "accion",
+  "MB.MI": "accion",
+  "DB1.DE": "accion",
+  "LLY": "accion",
+  "VRSN": "accion",
+  "AMGN": "accion",
+  "LH": "accion",
+  "EZJ.L": "accion",
+  "MRNA": "accion",
+  "IMCD.AS": "accion",
+  "BDX": "accion",
+  "CCC.L": "accion",
+  "BMPS.MI": "accion",
+  "CAH": "accion",
+  "CVX": "accion",
+  "TRGP": "accion",
+  "SN": "accion",
+  "BNY": "accion",
+  "AIZ": "accion",
+  "ILMN": "accion",
+  "TTE.PA": "accion",
+  "NN.AS": "accion",
+  "FDX": "accion",
+  "IUSN": "etf",
+  "VTRS": "accion",
+  "KO": "accion",
+  "RWE.DE": "accion",
+  "SDZ.SW": "accion",
+  "DELL": "accion",
+  "ITRK.L": "accion",
+  "PSX": "accion",
+  "CSX": "accion",
+  "DGX": "accion",
+  "BBY.L": "accion",
+  "EXPD": "accion",
+  "EVRG": "accion",
+  "WELL": "accion",
+  "UU.L": "accion",
+  "SGRO.L": "accion",
+  "MRK": "accion",
+  "SPM.MI": "accion",
+  "IBE.MC": "accion",
+  "DSFIR.AS": "accion",
+  "G.MI": "accion",
+  "DCC.L": "accion",
+  "ELE.MC": "accion",
+  "JNJ": "accion",
+  "TGT": "accion",
+  "IVZ": "accion",
+  "BGEO.L": "accion",
+  "EG": "accion"
  },
  "nombres": {
-  "UNI.MC": "Unicaja",
-  "UNI.MI": "Unipol",
-  "DB1.DE": "Deutsche Börse",
-  "PSX": "Phillips 66",
-  "CRDA.L": "Croda International",
-  "ENG.MC": "Enagás",
-  "CAH": "Cardinal Health",
-  "ABN.AS": "ABN AMRO",
-  "ILMN": "Illumina, Inc.",
-  "MSI": "Motorola Solutions",
-  "VTRS": "Viatris",
-  "MPC": "Marathon Petroleum",
-  "MB.MI": "Mediobanca",
-  "APA": "APA Corporation",
-  "EXPD": "Expeditors International",
-  "JNJ": "Johnson & Johnson",
-  "ENI.MI": "Eni",
-  "AAPL": "Apple Inc.",
-  "ELE.MC": "Endesa",
-  "SHELL.AS": "Shell plc",
-  "IVZ": "Invesco",
-  "MNST": "Monster Beverage",
-  "IBE.MC": "Iberdrola",
-  "MRNA": "Moderna",
-  "TRV": "Travelers Companies (The)",
-  "BGEO.L": "Lion Finance Group",
-  "AIZ": "Assurant",
-  "DELL": "Dell Technologies",
-  "MRK": "Merck & Co.",
-  "FDX": "FedEx",
-  "ITRK.L": "Intertek",
-  "BEN": "Franklin Resources",
-  "SLHN.SW": "Swiss Life Holding AG",
-  "DSFIR.AS": "DSM Firmenich AG",
-  "BNZL.L": "Bunzl",
-  "GWW": "W. W. Grainger",
-  "CVX": "Chevron Corporation",
-  "SPM.MI": "Saipem",
-  "TRGP": "Targa Resources",
-  "ASRNL.AS": "ASR Nederland",
   "CCEP.L": "Coca-Cola Europacific Partners",
-  "SN": "SharkNinja",
+  "ENG.MC": "Enagás",
+  "CNC": "Centene Corporation",
+  "UNI.MC": "Unicaja",
+  "PTC": "PTC Inc.",
+  "ENX.PA": "Euronext",
+  "SLHN.SW": "Swiss Life Holding AG",
+  "MNST": "Monster Beverage",
+  "REP.MC": "Repsol",
+  "HSX.L": "Hiscox",
+  "MSI": "Motorola Solutions",
+  "NDSN": "Nordson Corporation",
+  "ENI.MI": "Eni",
+  "NUE": "Nucor",
   "HPE": "Hewlett Packard Enterprise",
-  "HST": "Host Hotels & Resorts",
-  "CSX": "CSX Corporation",
-  "BNY": "BNY Mellon",
-  "BMPS.MI": "Banca Monte dei Paschi di Siena",
+  "BNZL.L": "Bunzl",
+  "SHELL.AS": "Shell plc",
+  "ASRNL.AS": "ASR Nederland",
+  "TRV": "Travelers Companies (The)",
+  "CRDA.L": "Croda International",
   "TXN": "Texas Instruments",
-  "AMGN": "Amgen",
-  "IUSN": "iShares MSCI World Small Cap UCITS ETF (Acc)",
-  "TTE.PA": "TotalEnergies",
-  "UU.L": "United Utilities",
-  "BBY.L": "Balfour Beatty",
-  "WELL": "Welltower",
-  "EZJ.L": "EasyJet",
+  "BEN": "Franklin Resources",
+  "APA": "APA Corporation",
+  "MPC": "Marathon Petroleum",
+  "UNI.MI": "Unipol",
   "AI.PA": "Air Liquide",
   "BAYN.DE": "Bayer",
-  "EVRG": "Evergy",
-  "SGRO.L": "Segro",
-  "REP.MC": "Repsol",
-  "TGT": "Target Corporation",
-  "VRSN": "Verisign",
-  "DCC.L": "DCC Energy",
-  "IMCD.AS": "IMCD",
-  "NDSN": "Nordson Corporation",
-  "RWE.DE": "RWE",
-  "ABBV": "AbbVie",
-  "G.MI": "Generali",
-  "CNC": "Centene Corporation",
-  "KO": "Coca-Cola Company (The)",
-  "LLY": "Lilly (Eli)",
-  "CCC.L": "Computacenter",
-  "NUE": "Nucor",
-  "SDZ.SW": "Sandoz",
-  "DGX": "Quest Diagnostics",
-  "NN.AS": "NN Group",
-  "LH": "Labcorp",
   "VLO": "Valero Energy",
-  "HSX.L": "Hiscox"
+  "HST": "Host Hotels & Resorts",
+  "ABN.AS": "ABN AMRO",
+  "MB.MI": "Mediobanca",
+  "DB1.DE": "Deutsche Börse",
+  "LLY": "Lilly (Eli)",
+  "VRSN": "Verisign",
+  "AMGN": "Amgen",
+  "LH": "Labcorp",
+  "EZJ.L": "EasyJet",
+  "MRNA": "Moderna",
+  "IMCD.AS": "IMCD",
+  "BDX": "Becton Dickinson",
+  "CCC.L": "Computacenter",
+  "BMPS.MI": "Banca Monte dei Paschi di Siena",
+  "CAH": "Cardinal Health",
+  "CVX": "Chevron Corporation",
+  "TRGP": "Targa Resources",
+  "SN": "SharkNinja",
+  "BNY": "BNY Mellon",
+  "AIZ": "Assurant",
+  "ILMN": "Illumina, Inc.",
+  "TTE.PA": "TotalEnergies",
+  "NN.AS": "NN Group",
+  "FDX": "FedEx",
+  "IUSN": "iShares MSCI World Small Cap UCITS ETF (Acc)",
+  "VTRS": "Viatris",
+  "KO": "Coca-Cola Company (The)",
+  "RWE.DE": "RWE",
+  "SDZ.SW": "Sandoz",
+  "DELL": "Dell Technologies",
+  "ITRK.L": "Intertek",
+  "PSX": "Phillips 66",
+  "CSX": "CSX Corporation",
+  "DGX": "Quest Diagnostics",
+  "BBY.L": "Balfour Beatty",
+  "EXPD": "Expeditors International",
+  "EVRG": "Evergy",
+  "WELL": "Welltower",
+  "UU.L": "United Utilities",
+  "SGRO.L": "Segro",
+  "MRK": "Merck & Co.",
+  "SPM.MI": "Saipem",
+  "IBE.MC": "Iberdrola",
+  "DSFIR.AS": "DSM Firmenich AG",
+  "G.MI": "Generali",
+  "DCC.L": "DCC Energy",
+  "ELE.MC": "Endesa",
+  "JNJ": "Johnson & Johnson",
+  "TGT": "Target Corporation",
+  "IVZ": "Invesco",
+  "BGEO.L": "Lion Finance Group",
+  "EG": "Everest Group"
  }
 }
